@@ -177,7 +177,7 @@ function hinduVara(dob, utcDate, lat, lon, tzOffset = 330) {
   return { vara: VARA[(civilDow + (before ? 6 : 0)) % 7], sunrise: sunrise ? sunrise.date : null };
 }
 
-function getPanchang(moonSid, sunSid, utcDate, lat, lon, dob) {
+function getPanchang(moonSid, sunSid, utcDate, lat, lon, dob, tz = 330) {
   const moonSun   = norm(moonSid - sunSid);
   const tithiNum  = Math.floor(moonSun / 12) + 1;            // 1–30
   const paksha    = tithiNum <= 15 ? 'शुक्ल' : 'कृष्ण';
@@ -187,7 +187,7 @@ function getPanchang(moonSid, sunSid, utcDate, lat, lon, dob) {
   const yoga      = YOGA[yogaIdx];
   const karana    = karanaName(moonSun);
 
-  const { vara, sunrise } = hinduVara(dob, utcDate, lat, lon);
+  const { vara, sunrise } = hinduVara(dob, utcDate, lat, lon, tz);
 
   const month     = lunarMonth(utcDate);
   const mas       = (month.adhik ? 'अधिक ' : '') + month.name;
@@ -269,8 +269,9 @@ function getDasha(nakIdx, moonSid, birthDate) {
 
 // ── Public API ─────────────────────────────────────────────
 
-function generateJanamPatrika({ name, dob, tob, place, lat, lon }) {
-  const utcDate  = toUtcDate(dob, tob);
+// tz: the birth place's UTC offset in minutes (IST = 330, the default).
+function generateJanamPatrika({ name, dob, tob, place, lat, lon, tz = 330 }) {
+  const utcDate  = toUtcDate(dob, tob, tz);
   const t        = Astro.MakeTime(utcDate);
   const ayan     = lahiriAyanamsha(utcDate);
 
@@ -281,7 +282,7 @@ function generateJanamPatrika({ name, dob, tob, place, lat, lon }) {
 
   const planets  = getAllPlanets(utcDate);
   const lagna    = getLagna(utcDate, lat, lon);
-  const panchang = getPanchang(moonSid, sunSid, utcDate, lat, lon, dob);
+  const panchang = getPanchang(moonSid, sunSid, utcDate, lat, lon, dob, tz);
   const dasha    = getDasha(panchang.nakIdx, moonSid, utcDate);
 
   // Group planets by HOUSE (North Indian rotating chart, H1 = Lagna sign)
@@ -301,7 +302,7 @@ function generateJanamPatrika({ name, dob, tob, place, lat, lon }) {
   const marsFromLagna = ((mars.rashiIdx - lagna.rashiIdx + 12) % 12) + 1;
   const marsFromMoon  = ((mars.rashiIdx - moonRashi + 12) % 12) + 1;
   const doshHouses    = [1, 2, 4, 7, 8, 12];
-  const hhmm = d => (d ? new Date(d.getTime() + 330 * 60000).toISOString().slice(11, 16) : '—');
+  const hhmm = d => (d ? new Date(d.getTime() + tz * 60000).toISOString().slice(11, 16) : '—');
   const details = {
     rashi:          `${RASHI_SYMBOL[moonRashi]} ${RASHI[moonRashi]}`,
     naamAkshar:     akshar,
@@ -332,7 +333,8 @@ function generateJanamPatrika({ name, dob, tob, place, lat, lon }) {
   byRashi[lagna.rashiIdx] = ['ल', ...byRashi[lagna.rashiIdx]];
 
   return {
-    info:    { name, dob, tob, place, lat, lon },
+    info:    { name, dob, tob, place, lat, lon, tz },
+    birthUtc: utcDate.toISOString(),
     panchang: {
       vara:     panchang.vara,
       mas:      panchang.mas,
@@ -358,4 +360,4 @@ function generateJanamPatrika({ name, dob, tob, place, lat, lon }) {
   };
 }
 
-module.exports = { generateJanamPatrika, RASHI, NAKSHATRA, PLANETS, DASHA_LORDS };
+module.exports = { generateJanamPatrika, toUtcDate, RASHI, NAKSHATRA, PLANETS, DASHA_LORDS, DASHA_YRS };

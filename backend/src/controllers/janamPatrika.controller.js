@@ -1,6 +1,27 @@
 'use strict';
 const pool   = require('../config/db');
 const { generateJanamPatrika } = require('../services/janamPatrikaService');
+const { analyzeBirth } = require('../services/kundliAnalysisService');
+
+// POST /api/admin/janam-patrika/analyze — chart facts (houses, lords, dignity, yogas,
+// dasha, gochar, rule tags) for phaladesh. tz is the birth place's UTC offset in minutes.
+exports.analyze = async (req, res) => {
+  try {
+    const { name, dob, tob, place, lat, lon, tz } = req.body;
+    if (!name || !dob || lat == null || lon == null)
+      return res.status(400).json({ success: false, message: 'नाव, जन्मतारीख आणि जन्मस्थळ आवश्यक आहे.' });
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dob) || (tob && !/^\d{1,2}:\d{2}$/.test(tob)))
+      return res.status(400).json({ success: false, message: 'जन्मतारीख YYYY-MM-DD आणि वेळ HH:MM स्वरूपात द्या.' });
+    const tzMin = tz == null ? 330 : Number(tz);
+    if (!Number.isFinite(tzMin) || Math.abs(tzMin) > 840)
+      return res.status(400).json({ success: false, message: 'टाइमझोन चुकीचा आहे.' });
+    const { patrika, analysis } = analyzeBirth({ name, dob, tob: tob || '12:00', place, lat: +lat, lon: +lon, tz: tzMin });
+    res.json({ success: true, data: { patrika, analysis } });
+  } catch (err) {
+    console.error('analyzeKundli error:', err);
+    res.status(500).json({ success: false, message: 'कुंडली विश्लेषण करता आले नाही.' });
+  }
+};
 
 exports.generate = async (req, res) => {
   try {

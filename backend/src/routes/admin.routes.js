@@ -133,6 +133,7 @@ router.delete('/samagri/:id',              ...admin, samagriCtrl.remove);
 const jpCtrl = require('../controllers/janamPatrika.controller');
 router.post('/janam-patrika/generate', ...admin, jpCtrl.generate);
 router.post('/janam-patrika/save',     ...admin, jpCtrl.save);
+router.post('/janam-patrika/analyze',  ...admin, jpCtrl.analyze);
 router.get('/janam-patrika',           ...admin, jpCtrl.getAll);
 router.get('/janam-patrika/:id',       ...admin, jpCtrl.getById);
 router.delete('/janam-patrika/:id',    ...admin, jpCtrl.remove);
