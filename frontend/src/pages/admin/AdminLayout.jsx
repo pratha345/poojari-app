@@ -14,7 +14,7 @@ import {
   FaRightFromBracket, FaUser,
   FaShieldHalved, FaAngleLeft, FaAngleRight,
   FaArrowUpRightFromSquare, FaOm, FaBars, FaXmark, FaBookOpen,
-  FaStar, FaBell,
+  FaStar, FaBell, FaRobot,
 } from 'react-icons/fa6';
 import { FaHandsPraying as FaLogo } from 'react-icons/fa6';
 import { tenantConfigAPI } from '../../api/index.js';
@@ -45,6 +45,7 @@ const NAV_ADMIN = [
   { to: '/admin/theme',         icon: FaPalette,      label: 'थीम सेटिंग्ज',    feature: 'theme'       },
   { to: '/admin/kundali-milan', icon: FaInfinity,     label: 'कुंडली मिलान',    feature: 'kundali'     },
   { to: '/admin/janam-patrika', icon: FaScroll,       label: 'जन्म पत्रिका',    feature: 'kundali'     },
+  { to: '/admin/ai-guruji',     icon: FaRobot,        label: 'AI गुरुजी',        feature: 'kundali'     },
   { to: '/admin/blog',          icon: FaNewspaper,    label: 'ब्लॉग',            feature: 'blog'        },
   { to: '/admin/aarti',         icon: FaBell,         label: 'आरती संग्रह',      feature: 'blog'        },
 
@@ -93,6 +94,7 @@ const NAV_SUPER = [
   { to: '/admin/theme',         icon: FaPalette,      label: 'थीम सेटिंग्ज' },
   { to: '/admin/kundali-milan', icon: FaInfinity,     label: 'कुंडली मिलान' },
   { to: '/admin/janam-patrika', icon: FaScroll,       label: 'जन्म पत्रिका' },
+  { to: '/admin/ai-guruji',     icon: FaRobot,        label: 'AI गुरुजी'     },
   { to: '/admin/blog',          icon: FaNewspaper,    label: 'ब्लॉग'         },
   { to: '/admin/aarti',         icon: FaBell,         label: 'आरती संग्रह'  },
 

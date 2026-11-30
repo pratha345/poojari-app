@@ -139,6 +139,7 @@ router.post('/janam-patrika/analyze',  ...admin, jpCtrl.analyze);
 const jrCtrl = require('../controllers/jyotishRules.controller');
 router.get('/jyotish-rules',          ...admin, jrCtrl.list);
 router.post('/jyotish-rules/match',   ...admin, jrCtrl.matchForBirth);
+router.post('/jyotish-rules/bulk',    ...admin, jrCtrl.bulkUpdate);
 router.patch('/jyotish-rules/:id',    ...admin, jrCtrl.update);
 
 // AI Guruji phaladesh (admin preview)

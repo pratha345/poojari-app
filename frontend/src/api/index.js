@@ -161,6 +161,14 @@ export const janamPatrikaAPI = {
   remove:   (id)    => api.delete(`/admin/janam-patrika/${id}`),
 };
 
+// AI Guruji: phaladesh report and the jyotish rule base (admin)
+export const aiGurujiAPI = {
+  report:      (data)   => api.post('/admin/ai-guruji/report', data, { timeout: 120000 }),
+  rules:       (params) => api.get('/admin/jyotish-rules', { params }),
+  updateRule:  (id, d)  => api.patch(`/admin/jyotish-rules/${id}`, d),
+  bulkStatus:  (ids, status) => api.post('/admin/jyotish-rules/bulk', { ids, status }),
+};
+
 // src/api/adminSamagri.api.js
 export const adminSamagriAPI = {
   getByPooja:       (poojaId)           => api.get(`/admin/samagri/${poojaId}`),

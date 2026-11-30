@@ -96,6 +96,7 @@ const AdminGallery    = lazy(() => import('./pages/admin/AdminGallery'));
 const ManageHalls     = lazy(() => import('./pages/admin/ManageHalls'));
 const ManageSamagri      = lazy(() => import('./pages/admin/ManageSamagri'));
 const JanamPatrika       = lazy(() => import('./pages/admin/JanamPatrika'));
+const AiGuruji           = lazy(() => import('./pages/admin/AiGuruji'));
 const TenantPujaConfig   = lazy(() => import('./pages/admin/TenantPujaConfig'));
 const TenantSamagriConfig= lazy(() => import('./pages/admin/TenantSamagriConfig'));
 const TenantPujaris      = lazy(() => import('./pages/admin/TenantPujaris'));
@@ -247,6 +248,7 @@ export default function App() {
             <Route path="/admin/aarti"          element={<BlogEditorRoute><ManageAarti /></BlogEditorRoute>} />
             <Route path="/admin/abhyasak"      element={<AdminRoute><ManageAbhyasak /></AdminRoute>} />
             <Route path="/admin/janam-patrika"  element={<AdminRoute><JanamPatrika /></AdminRoute>} />
+            <Route path="/admin/ai-guruji"      element={<AdminRoute><AiGuruji /></AdminRoute>} />
             <Route path="/admin/reviews"        element={<AdminRoute><ManageReviews /></AdminRoute>} />
             <Route path="/admin/upgrade-plan"  element={<AdminRoute><UpgradePlan /></AdminRoute>} />
             <Route path="/admin/tickets"         element={<AdminRoute><AdminTickets /></AdminRoute>} />

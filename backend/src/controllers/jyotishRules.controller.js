@@ -56,6 +56,21 @@ exports.update = async (req, res) => {
   }
 };
 
+// POST /api/admin/jyotish-rules/bulk  { ids: number[], status }
+exports.bulkUpdate = async (req, res) => {
+  try {
+    const { ids, status } = req.body;
+    if (!STATUSES.includes(status)) return res.status(400).json({ success: false, message: 'स्थिती चुकीची आहे.' });
+    const list = Array.isArray(ids) ? ids.map(Number).filter(Number.isInteger).slice(0, 500) : [];
+    if (!list.length) return res.status(400).json({ success: false, message: 'नियम निवडलेले नाहीत.' });
+    const [r] = await pool.query('UPDATE jyotish_rules SET status = ? WHERE id IN (?)', [status, list]);
+    res.json({ success: true, updated: r.affectedRows });
+  } catch (err) {
+    console.error('jyotishRules.bulkUpdate error:', err);
+    res.status(500).json({ success: false, message: 'बदल जतन करता आला नाही.' });
+  }
+};
+
 // POST /api/admin/jyotish-rules/match  { name, dob, tob, place, lat, lon, tz?, includePending? }
 exports.matchForBirth = async (req, res) => {
   try {
