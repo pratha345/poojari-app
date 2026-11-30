@@ -61,6 +61,8 @@ describe('houses, lords and planets', () => {
       'conj:sun:mercury', 'conj:moon:saturn', 'aspect:saturn:house:1', 'aspect:saturn:planet:sun', 'aspect:mars:planet:jupiter',
     ]));
     expect(a.tags).not.toContain('conj:sun:moon');
+    // Seven planets in Mesha, Tula, Makara, Karka, Meena: five signs -> Pasha yoga.
+    expect(a.tags).toContain('sankhya:5');
   });
 
   test('strength label explains itself', () => {

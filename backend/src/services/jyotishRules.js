@@ -17,6 +17,8 @@ const PATTERNS = [
   `moon:sign:${S}`,
   'moon:nakshatra:([0-9]|1[0-9]|2[0-6])',
   'moon:(waxing|waning)',
+  'sankhya:[1-7]',
+  `gochar:${PLANET}:from_moon:${H}`,
   `planet:${PLANET}:house:${H}`,
   `planet:${PLANET}:sign:${S}`,
   `planet:${PLANET}:dignity:${DIGNITY}`,
@@ -62,6 +64,8 @@ const VOCABULARY_DOC = `Tag vocabulary (all lowercase; houses 1-12 counted from 
 - lord:<H>:house:<N>                      lord of house H placed in house N
 - lagna:sign:<0-11> | moon:sign:<0-11> | moon:nakshatra:<0-26> (0 = Ashvini)
 - moon:waxing | moon:waning             (shukla / krishna paksha Moon)
+- sankhya:<1-7>                          number of signs occupied by the seven planets (sankhya yogas)
+- gochar:<planet>:from_moon:<1-12>       today's transit, house counted from the natal Moon sign
 - conj:<planetA>:<planetB>                the two planets in the same house
 - aspect:<planet>:house:<1-12> | aspect:<planet>:planet:<planet>   (Parashari aspects; Rahu/Ketu have none)
 - yoga:<${YOGAS.join('|')}>

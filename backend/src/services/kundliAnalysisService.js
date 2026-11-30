@@ -362,7 +362,9 @@ function buildTags({ lagnaSign, planets, houses, yogas, dosh, dasha, moonNak }) 
   const sunP = planets.find((p) => p.key === 'sun');
   // Waxing (shukla) while the Moon is less than 180° ahead of the Sun.
   const waxing = norm(moonP.lon - sunP.lon) < 180;
-  const t = [`lagna:sign:${lagnaSign}`, `moon:sign:${moonP.sign}`, `moon:nakshatra:${moonNak}`, waxing ? 'moon:waxing' : 'moon:waning'];
+  // Sankhya yogas (Phaladeepika 6.39): how many signs the seven planets occupy.
+  const sankhya = new Set(planets.filter((p) => SEVEN.includes(p.key)).map((p) => p.sign)).size;
+  const t = [`lagna:sign:${lagnaSign}`, `moon:sign:${moonP.sign}`, `moon:nakshatra:${moonNak}`, waxing ? 'moon:waxing' : 'moon:waning', `sankhya:${sankhya}`];
   for (const p of planets) {
     t.push(`planet:${p.key}:house:${p.house}`, `planet:${p.key}:sign:${p.sign}`);
     if (p.dignity !== 'node') t.push(`planet:${p.key}:dignity:${p.dignity}`);
@@ -423,12 +425,18 @@ function analyzeChart({ sid, retro = {}, lagnaSign, lagnaDeg = 0, dashaSequence 
   const dasha = dashaSequence ? dashaNow(dashaSequence, now) : null;
   const moonNak = Math.floor(sid.moon / (360 / 27));
   const natal = { lagnaSign, moonSign: P.moon.sign };
+  const gocharNowData = withGochar ? gocharNow(now, natal) : null;
+  const tags = buildTags({ lagnaSign, planets, houses, yogas, dosh, dasha, moonNak });
+  // Today's transits counted from the natal Moon sign (Phaladeepika ch. 26 judges gochar from the Moon).
+  if (gocharNowData) {
+    for (const g of gocharNowData.planets) tags.push(`gochar:${g.key}:from_moon:${g.houseFromMoon}`);
+  }
   return {
     lagna: { sign: lagnaSign, signMr: RASHI[lagnaSign], deg: lagnaDeg, lord: SIGN_LORD[lagnaSign], lordMr: MR[SIGN_LORD[lagnaSign]] },
     moon: { sign: P.moon.sign, signMr: RASHI[P.moon.sign], nakshatra: moonNak },
     planets, houses, yogas, mangalDosh: dosh, dasha,
-    gochar: withGochar ? gocharNow(now, natal) : null,
-    tags: buildTags({ lagnaSign, planets, houses, yogas, dosh, dasha, moonNak }),
+    gochar: gocharNowData,
+    tags,
     method: 'संपूर्ण-राशी भाव (लग्न राशीपासून), लाहिरी अयनांश, मध्यम राहू-केतू; बल हा केवळ अंदाज, षड्बल नव्हे.',
   };
 }

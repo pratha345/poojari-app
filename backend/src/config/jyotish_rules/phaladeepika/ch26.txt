@@ -1,0 +1,108 @@
+26|9-11|325|Transit of sun in house 1 from the natal Moon|gochar:sun:from_moon:1|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 1 व्या स्थानी: थकवा, धनहानी, चिडचिड, आजार आणि दगदगीचा प्रवास.
+26|9-11|325|Transit of sun in house 2 from the natal Moon|gochar:sun:from_moon:2|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 2 व्या स्थानी: धनहानी, असमाधान आणि फसवणूक होण्याची शक्यता.
+26|9-11|325|Transit of sun in house 3 from the natal Moon|gochar:sun:from_moon:3|general|shubh|0|गोचर: सूर्य जन्मराशीपासून 3 व्या स्थानी: नवे पद, धनलाभ, सुख, आरोग्य आणि शत्रूंचा नाश.
+26|9-11|325|Transit of sun in house 4 from the natal Moon|gochar:sun:from_moon:4|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 4 व्या स्थानी: आजार आणि दांपत्यसुखात अडथळे.
+26|9-11|325|Transit of sun in house 5 from the natal Moon|gochar:sun:from_moon:5|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 5 व्या स्थानी: मनाची अस्वस्थता, आरोग्याच्या तक्रारी आणि अडचणी.
+26|9-11|325|Transit of sun in house 6 from the natal Moon|gochar:sun:from_moon:6|general|shubh|0|गोचर: सूर्य जन्मराशीपासून 6 व्या स्थानी: आजारांचा नाश, शत्रूंचा पराभव आणि दुःख-चिंता दूर.
+26|9-11|325|Transit of sun in house 7 from the natal Moon|gochar:sun:from_moon:7|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 7 व्या स्थानी: दगदगीचा प्रवास, पोटाचे त्रास आणि मानहानी.
+26|9-11|325|Transit of sun in house 8 from the natal Moon|gochar:sun:from_moon:8|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 8 व्या स्थानी: भय, आजार, भांडणे, अधिकाऱ्यांची नाराजी आणि उष्णतेचा त्रास.
+26|9-11|325|Transit of sun in house 9 from the natal Moon|gochar:sun:from_moon:9|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 9 व्या स्थानी: संकट, अपमान, आप्तांपासून दुरावा आणि नैराश्य.
+26|9-11|325|Transit of sun in house 10 from the natal Moon|gochar:sun:from_moon:10|general|shubh|0|गोचर: सूर्य जन्मराशीपासून 10 व्या स्थानी: मोठे काम यशस्वीपणे पूर्ण होते.
+26|9-11|325|Transit of sun in house 11 from the natal Moon|gochar:sun:from_moon:11|general|shubh|0|गोचर: सूर्य जन्मराशीपासून 11 व्या स्थानी: नवे पद, मान, धनलाभ आणि आरोग्य.
+26|9-11|325|Transit of sun in house 12 from the natal Moon|gochar:sun:from_moon:12|general|ashubh|0|गोचर: सूर्य जन्मराशीपासून 12 व्या स्थानी: दुःख, धनहानी, मित्रांशी भांडण आणि ताप.
+26|12|326|Transit of moon in house 1 from the natal Moon|gochar:moon:from_moon:1|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 1 व्या स्थानी: भाग्योदय.
+26|12|326|Transit of moon in house 2 from the natal Moon|gochar:moon:from_moon:2|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 2 व्या स्थानी: धनहानी.
+26|12|326|Transit of moon in house 3 from the natal Moon|gochar:moon:from_moon:3|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 3 व्या स्थानी: यश.
+26|12|326|Transit of moon in house 4 from the natal Moon|gochar:moon:from_moon:4|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 4 व्या स्थानी: भीती.
+26|12|326|Transit of moon in house 5 from the natal Moon|gochar:moon:from_moon:5|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 5 व्या स्थानी: दुःख.
+26|12|326|Transit of moon in house 6 from the natal Moon|gochar:moon:from_moon:6|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 6 व्या स्थानी: आरोग्य.
+26|12|326|Transit of moon in house 7 from the natal Moon|gochar:moon:from_moon:7|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 7 व्या स्थानी: सुख.
+26|12|326|Transit of moon in house 8 from the natal Moon|gochar:moon:from_moon:8|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 8 व्या स्थानी: अप्रिय घटना.
+26|12|326|Transit of moon in house 9 from the natal Moon|gochar:moon:from_moon:9|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 9 व्या स्थानी: आजार.
+26|12|326|Transit of moon in house 10 from the natal Moon|gochar:moon:from_moon:10|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 10 व्या स्थानी: इच्छापूर्ती.
+26|12|326|Transit of moon in house 11 from the natal Moon|gochar:moon:from_moon:11|general|shubh|0|गोचर: चंद्र जन्मराशीपासून 11 व्या स्थानी: आनंद.
+26|12|326|Transit of moon in house 12 from the natal Moon|gochar:moon:from_moon:12|general|ashubh|0|गोचर: चंद्र जन्मराशीपासून 12 व्या स्थानी: खर्च.
+26|13-16|327|Transit of mars in house 1 from the natal Moon|gochar:mars:from_moon:1|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 1 व्या स्थानी: आप्तांपासून दुरावा आणि रक्त-पित्त-उष्णतेचे विकार.
+26|13-16|327|Transit of mars in house 2 from the natal Moon|gochar:mars:from_moon:2|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 2 व्या स्थानी: भीती, कटू बोलणे आणि धनहानी.
+26|13-16|327|Transit of mars in house 3 from the natal Moon|gochar:mars:from_moon:3|general|shubh|0|गोचर: मंगळ जन्मराशीपासून 3 व्या स्थानी: सर्व कामांत यश, सुख आणि सोन्याचे अलंकार.
+26|13-16|327|Transit of mars in house 4 from the natal Moon|gochar:mars:from_moon:4|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 4 व्या स्थानी: पदहानी, पोटाचे विकार आणि नातेवाइकांमुळे दुःख.
+26|13-16|327|Transit of mars in house 5 from the natal Moon|gochar:mars:from_moon:5|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 5 व्या स्थानी: ताप, चुकीच्या इच्छा, मुलामुळे मनस्ताप किंवा नातेवाइकांशी भांडण.
+26|13-16|327|Transit of mars in house 6 from the natal Moon|gochar:mars:from_moon:6|general|shubh|0|गोचर: मंगळ जन्मराशीपासून 6 व्या स्थानी: वादांचा शेवट, शत्रू माघार घेतात, आजार कमी, विजय, धनलाभ आणि सर्व कामांत यश.
+26|13-16|327|Transit of mars in house 7 from the natal Moon|gochar:mars:from_moon:7|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 7 व्या स्थानी: जोडीदाराशी मतभेद, डोळे व पोटाचे त्रास.
+26|13-16|327|Transit of mars in house 8 from the natal Moon|gochar:mars:from_moon:8|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 8 व्या स्थानी: ताप, रक्तस्राव किंवा जखमा, धन व मानाची हानी.
+26|13-16|327|Transit of mars in house 9 from the natal Moon|gochar:mars:from_moon:9|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 9 व्या स्थानी: धनहानीमुळे अपमान आणि शारीरिक दुर्बलता.
+26|13-16|327|Transit of mars in house 10 from the natal Moon|gochar:mars:from_moon:10|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 10 व्या स्थानी: वागणुकीत चूक किंवा प्रयत्नांत अपयश आणि थकवा.
+26|13-16|327|Transit of mars in house 11 from the natal Moon|gochar:mars:from_moon:11|general|shubh|0|गोचर: मंगळ जन्मराशीपासून 11 व्या स्थानी: धनलाभ, आरोग्य आणि जमीन-मालमत्तेत वाढ.
+26|13-16|327|Transit of mars in house 12 from the natal Moon|gochar:mars:from_moon:12|general|ashubh|0|गोचर: मंगळ जन्मराशीपासून 12 व्या स्थानी: धनहानी आणि उष्णतेचे विकार.
+26|17|328|Transit of mercury in house 1 from the natal Moon|gochar:mercury:from_moon:1|general|ashubh|0|गोचर: बुध जन्मराशीपासून 1 व्या स्थानी: धनहानी.
+26|17|328|Transit of mercury in house 2 from the natal Moon|gochar:mercury:from_moon:2|general|shubh|0|गोचर: बुध जन्मराशीपासून 2 व्या स्थानी: धनलाभ.
+26|17|328|Transit of mercury in house 3 from the natal Moon|gochar:mercury:from_moon:3|general|ashubh|0|गोचर: बुध जन्मराशीपासून 3 व्या स्थानी: शत्रूंची भीती.
+26|17|328|Transit of mercury in house 4 from the natal Moon|gochar:mercury:from_moon:4|general|shubh|0|गोचर: बुध जन्मराशीपासून 4 व्या स्थानी: धनाचा ओघ.
+26|17|328|Transit of mercury in house 5 from the natal Moon|gochar:mercury:from_moon:5|general|ashubh|0|गोचर: बुध जन्मराशीपासून 5 व्या स्थानी: पत्नी-मुलांशी भांडण.
+26|17|328|Transit of mercury in house 6 from the natal Moon|gochar:mercury:from_moon:6|general|shubh|0|गोचर: बुध जन्मराशीपासून 6 व्या स्थानी: यश.
+26|17|328|Transit of mercury in house 7 from the natal Moon|gochar:mercury:from_moon:7|general|ashubh|0|गोचर: बुध जन्मराशीपासून 7 व्या स्थानी: मतभेद.
+26|17|328|Transit of mercury in house 8 from the natal Moon|gochar:mercury:from_moon:8|general|shubh|0|गोचर: बुध जन्मराशीपासून 8 व्या स्थानी: संतती व धनलाभ.
+26|17|328|Transit of mercury in house 9 from the natal Moon|gochar:mercury:from_moon:9|general|ashubh|0|गोचर: बुध जन्मराशीपासून 9 व्या स्थानी: अडथळे.
+26|17|328|Transit of mercury in house 10 from the natal Moon|gochar:mercury:from_moon:10|general|shubh|0|गोचर: बुध जन्मराशीपासून 10 व्या स्थानी: सर्व बाजूंनी सुख.
+26|17|328|Transit of mercury in house 11 from the natal Moon|gochar:mercury:from_moon:11|general|shubh|0|गोचर: बुध जन्मराशीपासून 11 व्या स्थानी: समृद्धी.
+26|17|328|Transit of mercury in house 12 from the natal Moon|gochar:mercury:from_moon:12|general|ashubh|0|गोचर: बुध जन्मराशीपासून 12 व्या स्थानी: अपमानाची भीती.
+26|18-20|329|Transit of jupiter in house 1 from the natal Moon|gochar:jupiter:from_moon:1|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 1 व्या स्थानी: स्थानबदल किंवा परदेशगमन, मोठा खर्च आणि इतरांबद्दल कटुता.
+26|18-20|329|Transit of jupiter in house 2 from the natal Moon|gochar:jupiter:from_moon:2|general|shubh|0|गोचर: गुरू जन्मराशीपासून 2 व्या स्थानी: धनलाभ, कौटुंबिक सुख आणि शब्दाला वजन.
+26|18-20|329|Transit of jupiter in house 3 from the natal Moon|gochar:jupiter:from_moon:3|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 3 व्या स्थानी: पदहानी, मित्रांपासून दुरावा, कामात अडथळे आणि आजार.
+26|18-20|329|Transit of jupiter in house 4 from the natal Moon|gochar:jupiter:from_moon:4|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 4 व्या स्थानी: नातेवाइकांमुळे दुःख, अपमान आणि पशुधनाला धोका.
+26|18-20|329|Transit of jupiter in house 5 from the natal Moon|gochar:jupiter:from_moon:5|general|shubh|0|गोचर: गुरू जन्मराशीपासून 5 व्या स्थानी: संतती-प्राप्ती, सज्जनांशी मैत्री आणि राजकृपा.
+26|18-20|329|Transit of jupiter in house 6 from the natal Moon|gochar:jupiter:from_moon:6|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 6 व्या स्थानी: शत्रू व भाऊबंदांचा त्रास आणि आजार.
+26|18-20|329|Transit of jupiter in house 7 from the natal Moon|gochar:jupiter:from_moon:7|general|shubh|0|गोचर: गुरू जन्मराशीपासून 7 व्या स्थानी: शुभ कार्यासाठी प्रवास, जोडीदारासह सुख आणि संतती.
+26|18-20|329|Transit of jupiter in house 8 from the natal Moon|gochar:jupiter:from_moon:8|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 8 व्या स्थानी: दगदगीचा प्रवास, दुर्भाग्य, धनहानी आणि दुःख.
+26|18-20|329|Transit of jupiter in house 9 from the natal Moon|gochar:jupiter:from_moon:9|general|shubh|0|गोचर: गुरू जन्मराशीपासून 9 व्या स्थानी: सर्व प्रकारची समृद्धी.
+26|18-20|329|Transit of jupiter in house 10 from the natal Moon|gochar:jupiter:from_moon:10|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 10 व्या स्थानी: मालमत्ता, पद व मुलांबाबत धोका.
+26|18-20|329|Transit of jupiter in house 11 from the natal Moon|gochar:jupiter:from_moon:11|general|shubh|0|गोचर: गुरू जन्मराशीपासून 11 व्या स्थानी: संतती, नवे पद व मान.
+26|18-20|329|Transit of jupiter in house 12 from the natal Moon|gochar:jupiter:from_moon:12|general|ashubh|0|गोचर: गुरू जन्मराशीपासून 12 व्या स्थानी: मालमत्तेमुळे दुःख व भीती.
+26|21|330|Transit of venus in house 1 from the natal Moon|gochar:venus:from_moon:1|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 1 व्या स्थानी: सर्व प्रकारचे उपभोग.
+26|21|330|Transit of venus in house 2 from the natal Moon|gochar:venus:from_moon:2|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 2 व्या स्थानी: धनलाभ.
+26|21|330|Transit of venus in house 3 from the natal Moon|gochar:venus:from_moon:3|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 3 व्या स्थानी: समृद्धी.
+26|21|330|Transit of venus in house 4 from the natal Moon|gochar:venus:from_moon:4|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 4 व्या स्थानी: सुख व मित्रांत वाढ.
+26|21|330|Transit of venus in house 5 from the natal Moon|gochar:venus:from_moon:5|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 5 व्या स्थानी: संतती-प्राप्ती.
+26|21|330|Transit of venus in house 6 from the natal Moon|gochar:venus:from_moon:6|general|ashubh|0|गोचर: शुक्र जन्मराशीपासून 6 व्या स्थानी: संकट.
+26|21|330|Transit of venus in house 7 from the natal Moon|gochar:venus:from_moon:7|general|ashubh|0|गोचर: शुक्र जन्मराशीपासून 7 व्या स्थानी: जोडीदाराला त्रास.
+26|21|330|Transit of venus in house 8 from the natal Moon|gochar:venus:from_moon:8|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 8 व्या स्थानी: धनलाभ.
+26|21|330|Transit of venus in house 9 from the natal Moon|gochar:venus:from_moon:9|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 9 व्या स्थानी: सुख.
+26|21|330|Transit of venus in house 10 from the natal Moon|gochar:venus:from_moon:10|general|ashubh|0|गोचर: शुक्र जन्मराशीपासून 10 व्या स्थानी: भांडण.
+26|21|330|Transit of venus in house 11 from the natal Moon|gochar:venus:from_moon:11|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 11 व्या स्थानी: सुरक्षितता.
+26|21|330|Transit of venus in house 12 from the natal Moon|gochar:venus:from_moon:12|general|shubh|0|गोचर: शुक्र जन्मराशीपासून 12 व्या स्थानी: धनलाभ.
+26|22-23|331|Transit of saturn in house 1 from the natal Moon|gochar:saturn:from_moon:1|general|ashubh|1|गोचर: शनी जन्मराशीपासून 1 व्या स्थानी: आजार आणि कुटुंबात अंत्यकर्म करावे लागण्याचा प्रसंग (साडेसातीचा मधला टप्पा).
+26|22-23|331|Transit of saturn in house 2 from the natal Moon|gochar:saturn:from_moon:2|general|ashubh|0|गोचर: शनी जन्मराशीपासून 2 व्या स्थानी: धन व मुलांबाबत त्रास (साडेसातीचा शेवटचा टप्पा).
+26|22-23|331|Transit of saturn in house 3 from the natal Moon|gochar:saturn:from_moon:3|general|shubh|0|गोचर: शनी जन्मराशीपासून 3 व्या स्थानी: पद किंवा नोकरी, नोकरवर्ग आणि धनलाभ.
+26|22-23|331|Transit of saturn in house 4 from the natal Moon|gochar:saturn:from_moon:4|general|ashubh|0|गोचर: शनी जन्मराशीपासून 4 व्या स्थानी: जोडीदार, नातेवाईक व धनाबाबत हानी (अडीचकी).
+26|22-23|331|Transit of saturn in house 5 from the natal Moon|gochar:saturn:from_moon:5|general|ashubh|0|गोचर: शनी जन्मराशीपासून 5 व्या स्थानी: धनाची घट, संततीबाबत दुःख आणि मनाचा गोंधळ.
+26|22-23|331|Transit of saturn in house 6 from the natal Moon|gochar:saturn:from_moon:6|general|shubh|0|गोचर: शनी जन्मराशीपासून 6 व्या स्थानी: सर्व बाजूंनी सुख.
+26|22-23|331|Transit of saturn in house 7 from the natal Moon|gochar:saturn:from_moon:7|general|ashubh|0|गोचर: शनी जन्मराशीपासून 7 व्या स्थानी: जोडीदाराला त्रास, प्रवास आणि भीती.
+26|22-23|331|Transit of saturn in house 8 from the natal Moon|gochar:saturn:from_moon:8|general|ashubh|0|गोचर: शनी जन्मराशीपासून 8 व्या स्थानी: संतती, पशुधन, मित्र व धनाची हानी आणि आजार (अष्टम शनी).
+26|22-23|331|Transit of saturn in house 9 from the natal Moon|gochar:saturn:from_moon:9|general|ashubh|0|गोचर: शनी जन्मराशीपासून 9 व्या स्थानी: धनहानी, सत्कार्यात अडथळे, वडिलांसमान व्यक्तीबाबत दुःख आणि सततचे दुःख.
+26|22-23|331|Transit of saturn in house 10 from the natal Moon|gochar:saturn:from_moon:10|general|ashubh|0|गोचर: शनी जन्मराशीपासून 10 व्या स्थानी: चुकीचे काम घडणे, मानहानी आणि आजार.
+26|22-23|331|Transit of saturn in house 11 from the natal Moon|gochar:saturn:from_moon:11|general|shubh|0|गोचर: शनी जन्मराशीपासून 11 व्या स्थानी: सर्व प्रकारचे सुख, धन आणि विशेष मान.
+26|22-23|331|Transit of saturn in house 12 from the natal Moon|gochar:saturn:from_moon:12|general|ashubh|0|गोचर: शनी जन्मराशीपासून 12 व्या स्थानी: निष्फळ कामात दमछाक, शत्रूंकडून धनहानी आणि पत्नी-मुलांचे आजारपण (साडेसातीचा पहिला टप्पा).
+26|24|332|Transit of rahu in house 1 from the natal Moon|gochar:rahu:from_moon:1|general|ashubh|1|गोचर: राहू जन्मराशीपासून 1 व्या स्थानी: आजार किंवा गंभीर संकट.
+26|24|332|Transit of rahu in house 2 from the natal Moon|gochar:rahu:from_moon:2|general|ashubh|0|गोचर: राहू जन्मराशीपासून 2 व्या स्थानी: धनहानी.
+26|24|332|Transit of rahu in house 3 from the natal Moon|gochar:rahu:from_moon:3|general|shubh|0|गोचर: राहू जन्मराशीपासून 3 व्या स्थानी: सुख.
+26|24|332|Transit of rahu in house 4 from the natal Moon|gochar:rahu:from_moon:4|general|ashubh|0|गोचर: राहू जन्मराशीपासून 4 व्या स्थानी: दुःख.
+26|24|332|Transit of rahu in house 5 from the natal Moon|gochar:rahu:from_moon:5|general|ashubh|0|गोचर: राहू जन्मराशीपासून 5 व्या स्थानी: आर्थिक नुकसान.
+26|24|332|Transit of rahu in house 6 from the natal Moon|gochar:rahu:from_moon:6|general|shubh|0|गोचर: राहू जन्मराशीपासून 6 व्या स्थानी: सुख.
+26|24|332|Transit of rahu in house 7 from the natal Moon|gochar:rahu:from_moon:7|general|ashubh|0|गोचर: राहू जन्मराशीपासून 7 व्या स्थानी: हानी.
+26|24|332|Transit of rahu in house 8 from the natal Moon|gochar:rahu:from_moon:8|general|ashubh|1|गोचर: राहू जन्मराशीपासून 8 व्या स्थानी: मोठे संकट.
+26|24|332|Transit of rahu in house 9 from the natal Moon|gochar:rahu:from_moon:9|general|ashubh|0|गोचर: राहू जन्मराशीपासून 9 व्या स्थानी: हानी.
+26|24|332|Transit of rahu in house 10 from the natal Moon|gochar:rahu:from_moon:10|general|shubh|0|गोचर: राहू जन्मराशीपासून 10 व्या स्थानी: लाभ.
+26|24|332|Transit of rahu in house 11 from the natal Moon|gochar:rahu:from_moon:11|general|shubh|0|गोचर: राहू जन्मराशीपासून 11 व्या स्थानी: सुख.
+26|24|332|Transit of rahu in house 12 from the natal Moon|gochar:rahu:from_moon:12|general|ashubh|0|गोचर: राहू जन्मराशीपासून 12 व्या स्थानी: खर्च.
+26|2|322|Transit of ketu in house 1 from the natal Moon|gochar:ketu:from_moon:1|general|ashubh|0|गोचर: केतू जन्मराशीपासून 1 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 2 from the natal Moon|gochar:ketu:from_moon:2|general|ashubh|0|गोचर: केतू जन्मराशीपासून 2 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 3 from the natal Moon|gochar:ketu:from_moon:3|general|shubh|0|गोचर: केतू जन्मराशीपासून 3 व्या स्थानी: शुभ फल (3, 6, 10, 11 वे स्थान केतूसाठी शुभ).
+26|2|322|Transit of ketu in house 4 from the natal Moon|gochar:ketu:from_moon:4|general|ashubh|0|गोचर: केतू जन्मराशीपासून 4 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 5 from the natal Moon|gochar:ketu:from_moon:5|general|ashubh|0|गोचर: केतू जन्मराशीपासून 5 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 6 from the natal Moon|gochar:ketu:from_moon:6|general|shubh|0|गोचर: केतू जन्मराशीपासून 6 व्या स्थानी: शुभ फल (3, 6, 10, 11 वे स्थान केतूसाठी शुभ).
+26|2|322|Transit of ketu in house 7 from the natal Moon|gochar:ketu:from_moon:7|general|ashubh|0|गोचर: केतू जन्मराशीपासून 7 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 8 from the natal Moon|gochar:ketu:from_moon:8|general|ashubh|0|गोचर: केतू जन्मराशीपासून 8 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 9 from the natal Moon|gochar:ketu:from_moon:9|general|ashubh|0|गोचर: केतू जन्मराशीपासून 9 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.
+26|2|322|Transit of ketu in house 10 from the natal Moon|gochar:ketu:from_moon:10|general|shubh|0|गोचर: केतू जन्मराशीपासून 10 व्या स्थानी: शुभ फल (3, 6, 10, 11 वे स्थान केतूसाठी शुभ).
+26|2|322|Transit of ketu in house 11 from the natal Moon|gochar:ketu:from_moon:11|general|shubh|0|गोचर: केतू जन्मराशीपासून 11 व्या स्थानी: शुभ फल (3, 6, 10, 11 वे स्थान केतूसाठी शुभ).
+26|2|322|Transit of ketu in house 12 from the natal Moon|gochar:ketu:from_moon:12|general|ashubh|0|गोचर: केतू जन्मराशीपासून 12 व्या स्थानी: प्रतिकूल फल; केतूचे गोचर सूर्याप्रमाणे पाहावे.

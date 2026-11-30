@@ -1,0 +1,111 @@
+16|5-6|201|मेष lagna: 2nd lord venus with sun|lagna:sign:0,conj:sun:venus|education|shubh|0|द्वितीयेश (शुक्र) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|मेष lagna: 2nd lord venus with saturn|lagna:sign:0,conj:venus:saturn|education|ashubh|0|द्वितीयेश (शुक्र) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|मेष lagna: 2nd lord venus with jupiter|lagna:sign:0,conj:jupiter:venus|education|shubh|0|द्वितीयेश (शुक्र) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|मेष lagna: 2nd lord venus with mercury|lagna:sign:0,conj:mercury:venus|education|shubh|0|द्वितीयेश (शुक्र) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|मेष lagna: 2nd lord venus with moon|lagna:sign:0,conj:moon:venus|education|shubh|0|द्वितीयेश (शुक्र) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|मेष lagna: 2nd lord venus with mars|lagna:sign:0,conj:mars:venus|education|mishra|0|द्वितीयेश (शुक्र) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|मेष lagna: 2nd lord venus with rahu|lagna:sign:0,conj:venus:rahu|education|ashubh|0|द्वितीयेश (शुक्र) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|मेष lagna: 2nd lord venus with ketu|lagna:sign:0,conj:venus:ketu|education|ashubh|0|द्वितीयेश (शुक्र) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with sun|lagna:sign:1,conj:sun:mercury|education|shubh|0|द्वितीयेश (बुध) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with saturn|lagna:sign:1,conj:mercury:saturn|education|ashubh|0|द्वितीयेश (बुध) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with jupiter|lagna:sign:1,conj:mercury:jupiter|education|shubh|0|द्वितीयेश (बुध) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with venus|lagna:sign:1,conj:mercury:venus|education|shubh|0|द्वितीयेश (बुध) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with moon|lagna:sign:1,conj:moon:mercury|education|shubh|0|द्वितीयेश (बुध) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with mars|lagna:sign:1,conj:mars:mercury|education|mishra|0|द्वितीयेश (बुध) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with rahu|lagna:sign:1,conj:mercury:rahu|education|ashubh|0|द्वितीयेश (बुध) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|वृषभ lagna: 2nd lord mercury with ketu|lagna:sign:1,conj:mercury:ketu|education|ashubh|0|द्वितीयेश (बुध) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|मिथुन lagna: 2nd lord moon with sun|lagna:sign:2,conj:sun:moon|education|shubh|0|द्वितीयेश (चंद्र) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|मिथुन lagna: 2nd lord moon with saturn|lagna:sign:2,conj:moon:saturn|education|ashubh|0|द्वितीयेश (चंद्र) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|मिथुन lagna: 2nd lord moon with jupiter|lagna:sign:2,conj:moon:jupiter|education|shubh|0|द्वितीयेश (चंद्र) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|मिथुन lagna: 2nd lord moon with mercury|lagna:sign:2,conj:moon:mercury|education|shubh|0|द्वितीयेश (चंद्र) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|मिथुन lagna: 2nd lord moon with venus|lagna:sign:2,conj:moon:venus|education|shubh|0|द्वितीयेश (चंद्र) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|मिथुन lagna: 2nd lord moon with mars|lagna:sign:2,conj:moon:mars|education|mishra|0|द्वितीयेश (चंद्र) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|मिथुन lagna: 2nd lord moon with rahu|lagna:sign:2,conj:moon:rahu|education|ashubh|0|द्वितीयेश (चंद्र) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|मिथुन lagna: 2nd lord moon with ketu|lagna:sign:2,conj:moon:ketu|education|ashubh|0|द्वितीयेश (चंद्र) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|कर्क lagna: 2nd lord sun with saturn|lagna:sign:3,conj:sun:saturn|education|ashubh|0|द्वितीयेश (सूर्य) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|कर्क lagna: 2nd lord sun with jupiter|lagna:sign:3,conj:sun:jupiter|education|shubh|0|द्वितीयेश (सूर्य) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|कर्क lagna: 2nd lord sun with mercury|lagna:sign:3,conj:sun:mercury|education|shubh|0|द्वितीयेश (सूर्य) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|कर्क lagna: 2nd lord sun with venus|lagna:sign:3,conj:sun:venus|education|shubh|0|द्वितीयेश (सूर्य) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|कर्क lagna: 2nd lord sun with moon|lagna:sign:3,conj:sun:moon|education|shubh|0|द्वितीयेश (सूर्य) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|कर्क lagna: 2nd lord sun with mars|lagna:sign:3,conj:sun:mars|education|mishra|0|द्वितीयेश (सूर्य) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|कर्क lagna: 2nd lord sun with rahu|lagna:sign:3,conj:sun:rahu|education|ashubh|0|द्वितीयेश (सूर्य) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|कर्क lagna: 2nd lord sun with ketu|lagna:sign:3,conj:sun:ketu|education|ashubh|0|द्वितीयेश (सूर्य) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|सिंह lagna: 2nd lord mercury with sun|lagna:sign:4,conj:sun:mercury|education|shubh|0|द्वितीयेश (बुध) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|सिंह lagna: 2nd lord mercury with saturn|lagna:sign:4,conj:mercury:saturn|education|ashubh|0|द्वितीयेश (बुध) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|सिंह lagna: 2nd lord mercury with jupiter|lagna:sign:4,conj:mercury:jupiter|education|shubh|0|द्वितीयेश (बुध) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|सिंह lagna: 2nd lord mercury with venus|lagna:sign:4,conj:mercury:venus|education|shubh|0|द्वितीयेश (बुध) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|सिंह lagna: 2nd lord mercury with moon|lagna:sign:4,conj:moon:mercury|education|shubh|0|द्वितीयेश (बुध) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|सिंह lagna: 2nd lord mercury with mars|lagna:sign:4,conj:mars:mercury|education|mishra|0|द्वितीयेश (बुध) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|सिंह lagna: 2nd lord mercury with rahu|lagna:sign:4,conj:mercury:rahu|education|ashubh|0|द्वितीयेश (बुध) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|सिंह lagna: 2nd lord mercury with ketu|lagna:sign:4,conj:mercury:ketu|education|ashubh|0|द्वितीयेश (बुध) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|कन्या lagna: 2nd lord venus with sun|lagna:sign:5,conj:sun:venus|education|shubh|0|द्वितीयेश (शुक्र) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|कन्या lagna: 2nd lord venus with saturn|lagna:sign:5,conj:venus:saturn|education|ashubh|0|द्वितीयेश (शुक्र) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|कन्या lagna: 2nd lord venus with jupiter|lagna:sign:5,conj:jupiter:venus|education|shubh|0|द्वितीयेश (शुक्र) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|कन्या lagna: 2nd lord venus with mercury|lagna:sign:5,conj:mercury:venus|education|shubh|0|द्वितीयेश (शुक्र) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|कन्या lagna: 2nd lord venus with moon|lagna:sign:5,conj:moon:venus|education|shubh|0|द्वितीयेश (शुक्र) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|कन्या lagna: 2nd lord venus with mars|lagna:sign:5,conj:mars:venus|education|mishra|0|द्वितीयेश (शुक्र) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|कन्या lagna: 2nd lord venus with rahu|lagna:sign:5,conj:venus:rahu|education|ashubh|0|द्वितीयेश (शुक्र) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|कन्या lagna: 2nd lord venus with ketu|lagna:sign:5,conj:venus:ketu|education|ashubh|0|द्वितीयेश (शुक्र) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|तुला lagna: 2nd lord mars with sun|lagna:sign:6,conj:sun:mars|education|shubh|0|द्वितीयेश (मंगळ) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|तुला lagna: 2nd lord mars with saturn|lagna:sign:6,conj:mars:saturn|education|ashubh|0|द्वितीयेश (मंगळ) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|तुला lagna: 2nd lord mars with jupiter|lagna:sign:6,conj:mars:jupiter|education|shubh|0|द्वितीयेश (मंगळ) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|तुला lagna: 2nd lord mars with mercury|lagna:sign:6,conj:mars:mercury|education|shubh|0|द्वितीयेश (मंगळ) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|तुला lagna: 2nd lord mars with venus|lagna:sign:6,conj:mars:venus|education|shubh|0|द्वितीयेश (मंगळ) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|तुला lagna: 2nd lord mars with moon|lagna:sign:6,conj:moon:mars|education|shubh|0|द्वितीयेश (मंगळ) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|तुला lagna: 2nd lord mars with rahu|lagna:sign:6,conj:mars:rahu|education|ashubh|0|द्वितीयेश (मंगळ) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|तुला lagna: 2nd lord mars with ketu|lagna:sign:6,conj:mars:ketu|education|ashubh|0|द्वितीयेश (मंगळ) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with sun|lagna:sign:7,conj:sun:jupiter|education|shubh|0|द्वितीयेश (गुरू) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with saturn|lagna:sign:7,conj:jupiter:saturn|education|ashubh|0|द्वितीयेश (गुरू) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with mercury|lagna:sign:7,conj:mercury:jupiter|education|shubh|0|द्वितीयेश (गुरू) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with venus|lagna:sign:7,conj:jupiter:venus|education|shubh|0|द्वितीयेश (गुरू) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with moon|lagna:sign:7,conj:moon:jupiter|education|shubh|0|द्वितीयेश (गुरू) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with mars|lagna:sign:7,conj:mars:jupiter|education|mishra|0|द्वितीयेश (गुरू) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with rahu|lagna:sign:7,conj:jupiter:rahu|education|ashubh|0|द्वितीयेश (गुरू) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|वृश्चिक lagna: 2nd lord jupiter with ketu|lagna:sign:7,conj:jupiter:ketu|education|ashubh|0|द्वितीयेश (गुरू) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|धनु lagna: 2nd lord saturn with sun|lagna:sign:8,conj:sun:saturn|education|shubh|0|द्वितीयेश (शनी) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|धनु lagna: 2nd lord saturn with jupiter|lagna:sign:8,conj:jupiter:saturn|education|shubh|0|द्वितीयेश (शनी) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|धनु lagna: 2nd lord saturn with mercury|lagna:sign:8,conj:mercury:saturn|education|shubh|0|द्वितीयेश (शनी) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|धनु lagna: 2nd lord saturn with venus|lagna:sign:8,conj:venus:saturn|education|shubh|0|द्वितीयेश (शनी) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|धनु lagna: 2nd lord saturn with moon|lagna:sign:8,conj:moon:saturn|education|shubh|0|द्वितीयेश (शनी) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|धनु lagna: 2nd lord saturn with mars|lagna:sign:8,conj:mars:saturn|education|mishra|0|द्वितीयेश (शनी) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|धनु lagna: 2nd lord saturn with rahu|lagna:sign:8,conj:saturn:rahu|education|ashubh|0|द्वितीयेश (शनी) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|धनु lagna: 2nd lord saturn with ketu|lagna:sign:8,conj:saturn:ketu|education|ashubh|0|द्वितीयेश (शनी) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|मकर lagna: 2nd lord saturn with sun|lagna:sign:9,conj:sun:saturn|education|shubh|0|द्वितीयेश (शनी) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|मकर lagna: 2nd lord saturn with jupiter|lagna:sign:9,conj:jupiter:saturn|education|shubh|0|द्वितीयेश (शनी) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|मकर lagna: 2nd lord saturn with mercury|lagna:sign:9,conj:mercury:saturn|education|shubh|0|द्वितीयेश (शनी) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|मकर lagna: 2nd lord saturn with venus|lagna:sign:9,conj:venus:saturn|education|shubh|0|द्वितीयेश (शनी) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|मकर lagna: 2nd lord saturn with moon|lagna:sign:9,conj:moon:saturn|education|shubh|0|द्वितीयेश (शनी) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|मकर lagna: 2nd lord saturn with mars|lagna:sign:9,conj:mars:saturn|education|mishra|0|द्वितीयेश (शनी) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|मकर lagna: 2nd lord saturn with rahu|lagna:sign:9,conj:saturn:rahu|education|ashubh|0|द्वितीयेश (शनी) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|मकर lagna: 2nd lord saturn with ketu|lagna:sign:9,conj:saturn:ketu|education|ashubh|0|द्वितीयेश (शनी) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with sun|lagna:sign:10,conj:sun:jupiter|education|shubh|0|द्वितीयेश (गुरू) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with saturn|lagna:sign:10,conj:jupiter:saturn|education|ashubh|0|द्वितीयेश (गुरू) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with mercury|lagna:sign:10,conj:mercury:jupiter|education|shubh|0|द्वितीयेश (गुरू) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with venus|lagna:sign:10,conj:jupiter:venus|education|shubh|0|द्वितीयेश (गुरू) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with moon|lagna:sign:10,conj:moon:jupiter|education|shubh|0|द्वितीयेश (गुरू) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with mars|lagna:sign:10,conj:mars:jupiter|education|mishra|0|द्वितीयेश (गुरू) मंगळसोबत असल्यास: कष्टाच्या कामांत कुशल, पण पाठीमागे निंदा करण्याचा स्वभाव.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with rahu|lagna:sign:10,conj:jupiter:rahu|education|ashubh|0|द्वितीयेश (गुरू) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|कुंभ lagna: 2nd lord jupiter with ketu|lagna:sign:10,conj:jupiter:ketu|education|ashubh|0|द्वितीयेश (गुरू) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|5-6|201|मीन lagna: 2nd lord mars with sun|lagna:sign:11,conj:sun:mars|education|shubh|0|द्वितीयेश (मंगळ) सूर्यसोबत असल्यास: आपले ज्ञान आणि धन लोकहितासाठी वापरतो.
+16|5-6|201|मीन lagna: 2nd lord mars with saturn|lagna:sign:11,conj:mars:saturn|education|ashubh|0|द्वितीयेश (मंगळ) शनीसोबत असल्यास: विद्या अल्प आणि सामान्य दर्जाची राहते.
+16|5-6|201|मीन lagna: 2nd lord mars with jupiter|lagna:sign:11,conj:mars:jupiter|education|shubh|0|द्वितीयेश (मंगळ) गुरूसोबत असल्यास: धर्मशास्त्र आणि कायदा यांत प्रावीण्य.
+16|5-6|201|मीन lagna: 2nd lord mars with mercury|lagna:sign:11,conj:mars:mercury|education|shubh|0|द्वितीयेश (मंगळ) बुधसोबत असल्यास: राजकारण-व्यवहारात चतुर.
+16|5-6|201|मीन lagna: 2nd lord mars with venus|lagna:sign:11,conj:mars:venus|education|shubh|0|द्वितीयेश (मंगळ) शुक्रसोबत असल्यास: शृंगार आणि ललित कलांचा जाणकार.
+16|5-6|201|मीन lagna: 2nd lord mars with moon|lagna:sign:11,conj:moon:mars|education|shubh|0|द्वितीयेश (मंगळ) चंद्रसोबत असल्यास: कलांचे ज्ञान असते.
+16|5-6|201|मीन lagna: 2nd lord mars with rahu|lagna:sign:11,conj:mars:rahu|education|ashubh|0|द्वितीयेश (मंगळ) राहूसोबत असल्यास: बोलताना अडखळतो किंवा अस्पष्ट बोलतो.
+16|5-6|201|मीन lagna: 2nd lord mars with ketu|lagna:sign:11,conj:mars:ketu|education|ashubh|0|द्वितीयेश (मंगळ) केतूसोबत असल्यास: बोलताना अडखळतो आणि असत्य बोलण्याकडे कल.
+16|7|202|lagna lord in the 3rd and 3rd lord in the lagna|lord:1:house:3,lord:3:house:1|family|shubh|0|लग्नेश व तृतीयेश यांचे परिवर्तन: शूर, पराक्रमी, भावंडांना मदत करणारा आणि धाडसी कामे तडीस नेणारा.
+16|14|204|Lord of the 4th in house 6|lord:4:house:6|property|ashubh|0|चतुर्थेश दुःस्थानी (6 व्या स्थानी): घराला आगीपासून धोका आणि घर-मालमत्तेची हानी.
+16|14|204|Lord of the 4th in house 8|lord:4:house:8|property|ashubh|0|चतुर्थेश दुःस्थानी (8 व्या स्थानी): घराला आगीपासून धोका आणि घर-मालमत्तेची हानी.
+16|14|204|Lord of the 4th in house 12|lord:4:house:12|property|ashubh|0|चतुर्थेश दुःस्थानी (12 व्या स्थानी): घराला आगीपासून धोका आणि घर-मालमत्तेची हानी.
+16|14|204|rahu in the 4th house together with the 4th lord|planet:rahu:house:4,lord:4:house:4|property|ashubh|0|चतुर्थात चतुर्थेशासोबत राहू: राहते घर जुने व मोडकळीस आलेले.
+16|14|204|saturn in the 4th house together with the 4th lord|planet:saturn:house:4,lord:4:house:4|property|ashubh|0|चतुर्थात चतुर्थेशासोबत शनी: राहते घर जुने व मोडकळीस आलेले.
+16|22|207|sun in the 9th, lord of the 9th in house 6|planet:sun:house:9,lord:9:house:6|family|ashubh|1|नवमात सूर्य आणि नवमेश 6 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|22|207|sun in the 9th, lord of the 9th in house 8|planet:sun:house:9,lord:9:house:8|family|ashubh|1|नवमात सूर्य आणि नवमेश 8 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|22|207|sun in the 9th, lord of the 9th in house 12|planet:sun:house:9,lord:9:house:12|family|ashubh|1|नवमात सूर्य आणि नवमेश 12 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|22|207|mars in the 9th, lord of the 9th in house 6|planet:mars:house:9,lord:9:house:6|family|ashubh|1|नवमात मंगळ आणि नवमेश 6 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|22|207|mars in the 9th, lord of the 9th in house 8|planet:mars:house:9,lord:9:house:8|family|ashubh|1|नवमात मंगळ आणि नवमेश 8 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|22|207|mars in the 9th, lord of the 9th in house 12|planet:mars:house:9,lord:9:house:12|family|ashubh|1|नवमात मंगळ आणि नवमेश 12 व्या स्थानी: वडिलांच्या आयुष्याबाबत लहानपणी गंभीर धोका सांगितला आहे.
+16|27|208|Lagna lord in the 10th house|lord:1:house:10|career|shubh|0|लग्नेश दशमात: सर्वांकडून आदर, मोठी कीर्ती, सत्कर्मांची आवड, राजासारखे वैभव आणि दीर्घायुष्य.
+16|28|208|sun in the 10th house|planet:sun:house:10|career|shubh|0|दशमात सूर्य: मोठा व प्रभावशाली माणूस, लोकप्रिय; दशमेश चांगला असल्यास पराक्रमाची मोठी कामे तडीस नेतो.
+16|28|208|mars in the 10th house|planet:mars:house:10|career|shubh|0|दशमात मंगळ: मोठा व प्रभावशाली माणूस, लोकप्रिय; दशमेश चांगला असल्यास पराक्रमाची मोठी कामे तडीस नेतो.
