@@ -140,6 +140,10 @@ const jrCtrl = require('../controllers/jyotishRules.controller');
 router.get('/jyotish-rules',          ...admin, jrCtrl.list);
 router.post('/jyotish-rules/match',   ...admin, jrCtrl.matchForBirth);
 router.patch('/jyotish-rules/:id',    ...admin, jrCtrl.update);
+
+// AI Guruji phaladesh (admin preview)
+const agCtrl = require('../controllers/aiGuruji.controller');
+router.post('/ai-guruji/report',      ...admin, agCtrl.report);
 router.get('/janam-patrika',           ...admin, jpCtrl.getAll);
 router.get('/janam-patrika/:id',       ...admin, jpCtrl.getById);
 router.delete('/janam-patrika/:id',    ...admin, jpCtrl.remove);
