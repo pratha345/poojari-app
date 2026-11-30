@@ -1,0 +1,276 @@
+{
+ "usage": {
+  "input_tokens": 3017,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2140,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 3017,
+    "output_tokens": 5379,
+    "cache_read_input_tokens": 2140,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 5379,
+  "output_tokens_details": {
+   "thinking_tokens": 1110
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 6,
+   "sloka": "10",
+   "page": 87,
+   "condition_en": "Asubhavasi Yoga (vasi yoga formed by malefics)",
+   "tags": [],
+   "unmatched_reason": "Vasi yoga formed specifically by malefic planets; the benefic/malefic grouping cannot be tagged",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "जातक कपटी असतो, इतरांची निंदा करतो आणि दुष्टांशी मैत्री करतो. आचरण अधार्मिक असले तरी तो शास्त्रवचने उद्धृत करतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "10",
+   "page": 87,
+   "condition_en": "Asubhobhayachari Yoga (ubhayachari yoga formed by malefics)",
+   "tags": [],
+   "unmatched_reason": "Ubhayachari yoga formed specifically by malefic planets; the benefic/malefic grouping cannot be tagged",
+   "domain": "general",
+   "polarity": "ashubh",
+   "effect_mr": "सार्वजनिक अपमानामुळे जातकाला मोठा मानसिक त्रास होतो. तो विद्या, धन आणि भाग्य यांपासून वंचित राहतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "11",
+   "page": 87,
+   "condition_en": "Subhakartari Yoga (benefics hemming in)",
+   "tags": [],
+   "unmatched_reason": "Kartari yoga defined by benefics on both sides; benefic grouping cannot be tagged",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातक दीर्घायुषी, निर्भय, निरोगी आणि शत्रुरहित असतो. तो सुखी आणि श्रीमंत होतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 6,
+   "sloka": "11",
+   "page": 87,
+   "condition_en": "Papakartari Yoga (malefics hemming in)",
+   "tags": [],
+   "unmatched_reason": "Kartari yoga defined by malefics on both sides; malefic grouping cannot be tagged",
+   "domain": "general",
+   "polarity": "ashubh",
+   "effect_mr": "जातक गरीब, अशुद्ध आणि दुःखी असतो. त्याला पत्नी-संततीचे सुख मिळत नाही, एखाद्या अवयवाची हानी होऊ शकते आणि आयुष्य अल्प असते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 6,
+   "sloka": "12",
+   "page": 87,
+   "condition_en": "Amala Yoga (benefics in 10th from lagna or Moon)",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group and house counted from the Moon as an alternative",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सद्गुणी, धार्मिक, दयाळू, भाग्यवान आणि सौम्य असतो. राजाकडून त्याचा मोठा सन्मान होतो, तो गोड बोलणारा आणि धनवान असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "14-15",
+   "page": 88,
+   "condition_en": "Mahabhagya Yoga for a male: day birth with Sun, Moon and lagna in odd signs",
+   "tags": [],
+   "unmatched_reason": "Requires day birth and odd-sign group conditions not expressible in tags",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातक केवळ दर्शनानेच लोकांना आनंद देणारा, अतिशय दानशूर आणि प्रसिद्ध असतो. तो भूमीचा अधिपती होतो, निष्कलंक चारित्र्याचा असतो आणि सुमारे ८० वर्षे जगतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 6,
+   "sloka": "14-15",
+   "page": 89,
+   "condition_en": "Mahabhagya Yoga for a female: night birth with Sun, Moon and lagna in even signs",
+   "tags": [],
+   "unmatched_reason": "Requires female native, night birth and even-sign group conditions not expressible in tags",
+   "domain": "marriage",
+   "polarity": "shubh",
+   "effect_mr": "अशी स्त्री धनवान, दीर्घायुषी पती लाभलेली, पुत्र-नातवंडांनी युक्त, अत्यंत भाग्यवान आणि सुशील असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "16",
+   "page": 89,
+   "condition_en": "Kesari (Gajakesari) Yoga: Moon in a kendra from Jupiter",
+   "tags": [
+    "yoga:gajakesari"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सिंहाप्रमाणे शत्रूंचा नाश करतो, सभेत उदात्त भाषण करतो आणि भावनाप्रधान असतो. तो दीर्घायुषी, कीर्तिमान, अतिशय बुद्धिमान असून स्वपराक्रमाने यश मिळवतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "17",
+   "page": 89,
+   "condition_en": "Sakata Yoga: Moon in 6th, 8th or 12th from Jupiter, Moon not in a kendra from lagna",
+   "tags": [],
+   "unmatched_reason": "Houses counted from Jupiter, with exception clause; not expressible",
+   "domain": "general",
+   "polarity": "ashubh",
+   "effect_mr": "जातकाचे भाग्य वारंवार जाते आणि गमावलेले पुन्हा मिळते. तो सामान्य माणूस राहतो, त्याला अटळ मानसिक दुःख भोगावे लागते आणि तो अतिशय दुःखी असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "18",
+   "page": 89,
+   "condition_en": "Adhama Yoga: Moon in a kendra from the Sun",
+   "tags": [],
+   "unmatched_reason": "House counted from the Sun",
+   "domain": "general",
+   "polarity": "ashubh",
+   "effect_mr": "जातकाचे धन, वाहने, कीर्ती, सुख, ज्ञान, विद्या, औदार्य आणि उपभोग हे सर्व कनिष्ठ प्रतीचे असतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "18",
+   "page": 89,
+   "condition_en": "Sama Yoga: Moon in a panaphara from the Sun",
+   "tags": [],
+   "unmatched_reason": "House counted from the Sun",
+   "domain": "general",
+   "polarity": "mishra",
+   "effect_mr": "जातकाचे धन, वाहने, कीर्ती, सुख, ज्ञान, विद्या आणि उपभोग मध्यम प्रतीचे असतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "18",
+   "page": 89,
+   "condition_en": "Varishtha Yoga: Moon in an apoklima from the Sun",
+   "tags": [],
+   "unmatched_reason": "House counted from the Sun",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातकाचे धन, वाहने, कीर्ती, सुख, ज्ञान, बुद्धी, विनय, कौशल्य, विद्या, औदार्य आणि उपभोग उत्तम प्रतीचे असतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "19-20",
+   "page": 90,
+   "condition_en": "Vasumat Yoga: all benefics in upachaya houses from lagna or Moon",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group, house sets and alternative reckoning from the Moon",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक बहुधा घरीच राहतो आणि त्याच्याकडे भरपूर पैसा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "19-20",
+   "page": 90,
+   "condition_en": "Amala Yoga: benefics in the 10th from lagna or Moon",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group and alternative reckoning from the Moon",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक भूमीवर राज्य करणारा, धनवान, पुत्रवान, प्रसिद्ध, समृद्ध आणि विवेकी असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "19-20",
+   "page": 90,
+   "condition_en": "Pushkala Yoga: Moon-sign lord conjoined with lagna lord in a kendra or a very friendly house, and a strong benefic aspecting the lagna",
+   "tags": [],
+   "unmatched_reason": "Requires Moon-sign lord, friendly-house alternative, strength and benefic aspect",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक धनवान, राजसन्मानित आणि प्रसिद्ध असतो. तो सुंदर वस्त्रालंकारांनी नटलेला, गोड बोलणारा, सज्जन आणि अधिकारी असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "21-22",
+   "page": 91,
+   "condition_en": "Subhamala Yoga: benefics in the 5th, 6th and 7th houses",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group occupying a set of houses",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "जातक अधिकारी होतो, राजांकडून प्रशंसित असतो आणि उपभोगप्रिय असतो. तो दानशूर, इतरांना मदत करणारा, नातेवाईकांवर प्रेम करणारा, चांगली पत्नी व पुत्र लाभलेला आणि धैर्यवान असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "21,23",
+   "page": 91,
+   "condition_en": "Asubhamala Yoga: malefics in the 8th, 6th and 12th houses",
+   "tags": [],
+   "unmatched_reason": "Requires malefic group occupying a set of houses",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "जातक वाईट मार्गाला लागतो, दुःखी, कृतघ्न आणि भित्रा असतो. तो इतरांना त्रास देतो, भांडणे वाढवतो आणि लोकनिंदेस पात्र होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "21,24",
+   "page": 91,
+   "condition_en": "Lakshmi Yoga: 9th lord and Venus in own or exaltation signs that are kendras or trikonas",
+   "tags": [],
+   "unmatched_reason": "Requires OR of dignities and kendra/trikona house groups",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक निरोगी, धनवान आणि तेजस्वी असतो, लक्ष्मीचा कृपाप्रसाद लाभतो. तो प्रजेला संतुष्ट ठेवणारा श्रेष्ठ, दानशूर राजा असतो आणि उत्तम वाहनांतून प्रवास करतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "21,25",
+   "page": 92,
+   "condition_en": "Gauri Yoga: Moon in own/exaltation sign in a kendra or trikona, aspected by Jupiter",
+   "tags": [],
+   "unmatched_reason": "Requires OR of dignities and kendra/trikona house groups",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सुंदर देहाचा, कुलीन घराण्यातला आणि राजाचा मित्र असतो. त्याचे पुत्र सुशील असतात आणि त्याच्या यशाची सर्वत्र प्रशंसा होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "26-27",
+   "page": 92,
+   "condition_en": "Saraswati Yoga: Venus, Jupiter and Mercury in kendra, trikona or 2nd, with Jupiter strong in exaltation, own or friendly sign",
+   "tags": [],
+   "unmatched_reason": "Requires OR of house groups, dignity alternatives and strength",
+   "domain": "education",
+   "polarity": "shubh",
+   "effect_mr": "जातक अतिशय बुद्धिमान असून नाट्य, गद्य, पद्यरचना, गणित आणि काव्यशास्त्रात निपुण असतो.",
+   "sensitive": false
+  }
+ ]
+}

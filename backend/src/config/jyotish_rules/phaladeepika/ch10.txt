@@ -1,0 +1,19 @@
+# Phaladeepika ch. 10: kalatra (7th house). Rules needing malefic/benefic groups, navamsha or ashtakavarga are left out.
+10|2|141|Lord of the 7th in the 5th house|lord:7:house:5|marriage|ashubh|1|जोडीदाराच्या सुखात मोठी बाधा किंवा संततीबाबत अडचण.
+10|2|141|Lord of the 5th in the 7th house|lord:5:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्य-आरोग्याबाबत गंभीर धोका सांगितला आहे.
+10|2|141|Lord of the 8th in the 7th house|lord:8:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्य-आरोग्याबाबत गंभीर धोका सांगितला आहे.
+10|2|141|Sun and Rahu together in the 7th house|planet:sun:house:7,planet:rahu:house:7|wealth|ashubh|0|स्त्रियांशी संबंधांमुळे धनहानी.
+10|3|142|Venus in Vrishchika in the 7th house|planet:venus:sign:7,planet:venus:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्याला धोका असा योग.
+10|3|142|Mercury in Vrishabha in the 7th house|planet:mercury:sign:1,planet:mercury:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्याला धोका असा योग.
+10|3|142|Jupiter debilitated in the 7th house|planet:jupiter:dignity:debilitated,planet:jupiter:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्याला धोका असा योग.
+10|3|142|Saturn in Meena in the 7th house|planet:saturn:sign:11,planet:saturn:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्याला धोका असा योग.
+10|3|142|Mars in Meena in the 7th house|planet:mars:sign:11,planet:mars:house:7|marriage|ashubh|1|जोडीदाराच्या आयुष्याला धोका असा योग.
+10|3|142|Saturn and Mars together in the 7th house in Karka|planet:saturn:sign:3,planet:saturn:house:7,planet:mars:sign:3,planet:mars:house:7|marriage|shubh|0|पत्नी सदाचारी, भाग्यवान व सुंदर असते.
+10|8|144|Moon and Saturn together in the 7th house|conj:moon:saturn,planet:moon:house:7|marriage|ashubh|1|पुरुषाच्या कुंडलीत पत्नी किंवा संततीचे सुख कमी; स्त्रीच्या कुंडलीत पुनर्विवाहाचा योग.
+10|13|145|Mahadasha of the lord of the 7th|dasha:maha:lord_of:7|marriage|shubh|0|सप्तमेशाच्या दशेत विवाहाचा योग येतो.
+10|13|145|Antardasha of the lord of the 7th|dasha:antar:lord_of:7|marriage|shubh|0|सप्तमेशाच्या अंतर्दशेत विवाहाची शक्यता वाढते.
+10|13|145|Mahadasha of a planet placed in the 7th house|dasha:maha:in_house:7|marriage|shubh|0|सप्तम स्थानातील ग्रहाच्या दशेत विवाहाचा योग येतो.
+10|13|145|Mahadasha of Venus|dasha:maha:venus|marriage|shubh|0|शुक्र विवाहाचा कारक; त्याच्या दशेत विवाह व जोडीदाराचे सुख यांचा विचार करावा (गोचरात गुरूचे भ्रमणही पाहावे).
+10|4|142|Lord of the 7th debilitated, in an enemy sign, combust, or afflicted by malefics|-depends on the dignity of the 7th lord and on malefic groups|marriage|ashubh|1|सप्तमेश नीच, शत्रुराशीत, अस्त किंवा पापग्रहांनी पीडित असल्यास वैवाहिक सुखात मोठी बाधा.
+10|6|143|Lord of the 7th strong and benefic|-needs a strength judgement|marriage|shubh|0|सप्तमेश शुभ व बलवान असल्यास सुस्वभावी जोडीदार व चांगली संतती.
+10|9|144|7th house, its lord and Venus in even signs; lords of 5 and 7 strong and not combust|-needs several combined conditions|marriage|shubh|0|पत्नी व संततीचे सुख निश्चित लाभते.

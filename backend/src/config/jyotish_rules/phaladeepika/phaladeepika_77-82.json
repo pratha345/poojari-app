@@ -1,0 +1,250 @@
+{
+ "usage": {
+  "input_tokens": 3060,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2140,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 3060,
+    "output_tokens": 3792,
+    "cache_read_input_tokens": 2140,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 3792,
+  "output_tokens_details": {
+   "thinking_tokens": 598
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Sun in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "वडिलांकडून किंवा वडिलांच्या माध्यमातून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Moon in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "आईकडून किंवा आईच्या माध्यमातून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Mars in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "mishra",
+   "effect_mr": "शत्रूच्या माध्यमातून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Mercury in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "मित्राकडून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Jupiter in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "भावाकडून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Venus in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "पत्नीकडून किंवा पत्नीच्या माध्यमातून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "1",
+   "page": 79,
+   "condition_en": "Saturn in the 10th from the Lagna or the Moon, whichever is stronger",
+   "tags": [],
+   "unmatched_reason": "10th counted from Lagna or Moon, whichever is stronger; needs a strength comparison",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "नोकर किंवा सेवकांच्या माध्यमातून धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "2",
+   "page": 80,
+   "condition_en": "Lord of the 10th in the Sun's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "mishra",
+   "effect_mr": "फळझाडे, मंत्रजप, औषधे, लोकर, धातुकाम किंवा राजसेवा यांतून उपजीविका होते; कधी फसवणूक, जुगार किंवा असत्य यांतूनही कमाई होऊ शकते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "3",
+   "page": 80,
+   "condition_en": "Lord of the 10th in the Moon's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "मोती-पोवळे यांसारख्या जलोत्पन्न वस्तूंचा व्यापार, शेती, पशुपालन, तीर्थयात्रा, स्त्रीची सेवा किंवा कापडाचा व्यापार यांतून उत्पन्न मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "4",
+   "page": 80,
+   "condition_en": "Lord of the 10th in Mars's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "mishra",
+   "effect_mr": "धातू, युद्ध, स्वयंपाक, जमीन, सोने, शस्त्रे किंवा साहसी कामे यांतून उत्पन्न मिळते; कधी दुष्टांची संगत, हेरगिरी किंवा चोरी यांतूनही कमाई होऊ शकते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "5",
+   "page": 80,
+   "condition_en": "Lord of the 10th in Mercury's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "काव्यरचना, शास्त्राभ्यास, लेखनिकाचे किंवा कारकुनी काम, ज्योतिष, वेदपठण, मंत्रजप किंवा पौरोहित्य यांतून कमाई होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "6",
+   "page": 81,
+   "condition_en": "Lord of the 10th in Jupiter's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "ब्राह्मण, देवस्थान किंवा राजकृपा यांच्या साहाय्याने, तसेच पुराणकथन, शास्त्राभ्यास, धर्मोपदेश किंवा व्याजाने पैसे देण्यातून उपजीविका चालते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "7",
+   "page": 81,
+   "condition_en": "Lord of the 10th in Venus's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "स्त्री, गाई-म्हशी, हत्ती-घोडे, नृत्य-संगीत, चांदी, सुगंधी द्रव्ये, दूध, अलंकार, रेशमी वस्त्रे, राजाचा सहकारी म्हणून सेवा किंवा काव्यप्रतिभा यांतून कमाई होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "8",
+   "page": 81,
+   "condition_en": "Lord of the 10th in Saturn's navamsa",
+   "tags": [],
+   "unmatched_reason": "navamsha placement",
+   "domain": "career",
+   "polarity": "ashubh",
+   "effect_mr": "कंदमुळे-फळे, अंगमेहनत, ओझी वाहणे, हलक्या दर्जाचे धान्य, शिल्पकाम, लाकूडकाम किंवा हलकी कामे यांतून उपजीविका होते; कधी वधिक किंवा कसाई म्हणून काम करावे लागते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Lord of the navamsa occupied by the 10th lord is strong",
+   "tags": [],
+   "unmatched_reason": "navamsha lord and strength condition",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "फारसे कष्ट न करता धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Lord of the navamsa occupied by the 10th lord is weak",
+   "tags": [],
+   "unmatched_reason": "navamsha lord and strength condition",
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "धनप्राप्ती अल्प होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "The 10th-house sign (or the 10th lord's navamsa sign) is occupied or aspected by its own lord, or that navamsa is a fixed sign",
+   "tags": [],
+   "unmatched_reason": "OR-alternatives involving navamsha and aspect by a sign lord",
+   "domain": "travel",
+   "polarity": "shubh",
+   "effect_mr": "जातक आपल्याच देशात किंवा मूळ प्रदेशात राहून धन कमावतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "The 10th-house sign (or the 10th lord's navamsa sign) is occupied or aspected by planets other than its lord",
+   "tags": [],
+   "unmatched_reason": "OR-alternatives involving navamsha and generic planets",
+   "domain": "travel",
+   "polarity": "mishra",
+   "effect_mr": "जातक आपल्या मूळ देशाबाहेर, परप्रदेशात धन कमावतो.",
+   "sensitive": false
+  }
+ ]
+}

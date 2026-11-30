@@ -1,0 +1,70 @@
+9|1|134|Lagna in sign 0|lagna:sign:0|personality|mishra|0|गोल डोळे, गुडघे कमजोर, तापट स्वभाव, पाण्याची भीती, कमी आहार, सतत फिरतीवर, चंचल; खोटे बोलण्याकडे कल आणि अंगावर जखमांचे व्रण.
+9|13|138|Moon in sign 0 (same effects as that lagna)|moon:sign:0|personality|mishra|0|गोल डोळे, गुडघे कमजोर, तापट स्वभाव, पाण्याची भीती, कमी आहार, सतत फिरतीवर, चंचल; खोटे बोलण्याकडे कल आणि अंगावर जखमांचे व्रण.
+9|2|135|Lagna in sign 1|lagna:sign:1|personality|mishra|0|मांड्या भरीव व चेहरा मोठा, शेतीत रस, मध्य व उत्तर आयुष्यात सुख, दानशूर, क्षमाशील, कष्ट सहन करणारा आणि गुरेढोरे असलेला.
+9|13|138|Moon in sign 1 (same effects as that lagna)|moon:sign:1|personality|mishra|0|मांड्या भरीव व चेहरा मोठा, शेतीत रस, मध्य व उत्तर आयुष्यात सुख, दानशूर, क्षमाशील, कष्ट सहन करणारा आणि गुरेढोरे असलेला.
+9|3|135|Lagna in sign 2|lagna:sign:2|personality|mishra|0|काळेभोर डोळे, कुरळे केस, उंच नाक, संगीत-नृत्याची आवड, इतरांचे मन ओळखण्यात कुशल आणि घरात रमणारा.
+9|13|138|Moon in sign 2 (same effects as that lagna)|moon:sign:2|personality|mishra|0|काळेभोर डोळे, कुरळे केस, उंच नाक, संगीत-नृत्याची आवड, इतरांचे मन ओळखण्यात कुशल आणि घरात रमणारा.
+9|4|135|Lagna in sign 3|lagna:sign:3|personality|mishra|0|मित्रपरिवार मोठा, अनेक घरे, धनवान, बुद्धिमान, चालण्यात वेगवान, पाण्याची आवड; पत्नीच्या मताप्रमाणे वागणारा आणि पुत्र कमी.
+9|13|138|Moon in sign 3 (same effects as that lagna)|moon:sign:3|personality|mishra|0|मित्रपरिवार मोठा, अनेक घरे, धनवान, बुद्धिमान, चालण्यात वेगवान, पाण्याची आवड; पत्नीच्या मताप्रमाणे वागणारा आणि पुत्र कमी.
+9|5|135|Lagna in sign 4|lagna:sign:4|personality|mishra|0|रुंद चेहरा, गर्विष्ठ व बलवान, लहान गोष्टींवर राग, जंगल-डोंगरात जाण्याची आवड, आईची आज्ञा पाळणारा आणि दृढनिश्चयी.
+9|13|138|Moon in sign 4 (same effects as that lagna)|moon:sign:4|personality|mishra|0|रुंद चेहरा, गर्विष्ठ व बलवान, लहान गोष्टींवर राग, जंगल-डोंगरात जाण्याची आवड, आईची आज्ञा पाळणारा आणि दृढनिश्चयी.
+9|6|136|Lagna in sign 5|lagna:sign:5|personality|mishra|0|सत्यवादी व गोड बोलणारा, लाजाळू, शास्त्रांचा जाणकार, दुसऱ्यांच्या घर-धनामुळे मान मिळवणारा आणि संतती कमी.
+9|13|138|Moon in sign 5 (same effects as that lagna)|moon:sign:5|personality|mishra|0|सत्यवादी व गोड बोलणारा, लाजाळू, शास्त्रांचा जाणकार, दुसऱ्यांच्या घर-धनामुळे मान मिळवणारा आणि संतती कमी.
+9|7|136|Lagna in sign 6|lagna:sign:6|personality|mishra|0|शरीर सडपातळ, उंच, देव-ब्राह्मणांची उपासना करणारा, प्रवासी, युक्तिवादात निःपक्षपाती; दोन नावांनी ओळखला जाणारा आणि संतती कमी.
+9|13|138|Moon in sign 6 (same effects as that lagna)|moon:sign:6|personality|mishra|0|शरीर सडपातळ, उंच, देव-ब्राह्मणांची उपासना करणारा, प्रवासी, युक्तिवादात निःपक्षपाती; दोन नावांनी ओळखला जाणारा आणि संतती कमी.
+9|8|136|Lagna in sign 7|lagna:sign:7|personality|mishra|0|रुंद डोळे व छाती, लहानपणी आजारपण, आई-वडील किंवा गुरूंपासून दुरावा, कठोर कृत्ये; पण राजाकडून सन्मान.
+9|13|138|Moon in sign 7 (same effects as that lagna)|moon:sign:7|personality|mishra|0|रुंद डोळे व छाती, लहानपणी आजारपण, आई-वडील किंवा गुरूंपासून दुरावा, कठोर कृत्ये; पण राजाकडून सन्मान.
+9|9|137|Lagna in sign 8|lagna:sign:8|personality|mishra|0|लांब चेहरा व मान, मोठे कान-नाक, आपल्या कामात दक्ष, वक्ता, दानशूर, राजाचा आवडता, शत्रूंचा नाश करणारा आणि प्रेमाने वश होणारा.
+9|13|138|Moon in sign 8 (same effects as that lagna)|moon:sign:8|personality|mishra|0|लांब चेहरा व मान, मोठे कान-नाक, आपल्या कामात दक्ष, वक्ता, दानशूर, राजाचा आवडता, शत्रूंचा नाश करणारा आणि प्रेमाने वश होणारा.
+9|10|137|Lagna in sign 9|lagna:sign:9|personality|mishra|0|खालचे अवयव कमजोर, धैर्यवान, हाती घेतलेले काम पूर्ण करणारा, भाग्यवान, सतत फिरतीवर; आळस, वातविकार आणि दांभिकपणाकडे कल.
+9|13|138|Moon in sign 9 (same effects as that lagna)|moon:sign:9|personality|mishra|0|खालचे अवयव कमजोर, धैर्यवान, हाती घेतलेले काम पूर्ण करणारा, भाग्यवान, सतत फिरतीवर; आळस, वातविकार आणि दांभिकपणाकडे कल.
+9|11|137|Lagna in sign 10|lagna:sign:10|personality|mishra|0|लांबचा प्रवास सहन करणारा, सुगंध-फुलांची आवड, धनाचे चढउतार, साधने मर्यादित; लोभ आणि गुप्तपणे चुकीची कामे करण्याकडे कल.
+9|13|138|Moon in sign 10 (same effects as that lagna)|moon:sign:10|personality|mishra|0|लांबचा प्रवास सहन करणारा, सुगंध-फुलांची आवड, धनाचे चढउतार, साधने मर्यादित; लोभ आणि गुप्तपणे चुकीची कामे करण्याकडे कल.
+9|12|138|Lagna in sign 11|lagna:sign:11|personality|mishra|0|तेजस्वी व प्रमाणबद्ध शरीर, पत्नीवर प्रेम, विद्वान, कृतज्ञ, शत्रूंवर मात करणारा, सुंदर डोळे आणि भाग्यवान; समुद्राशी संबंधित वस्तूंतून धन.
+9|13|138|Moon in sign 11 (same effects as that lagna)|moon:sign:11|personality|mishra|0|तेजस्वी व प्रमाणबद्ध शरीर, पत्नीवर प्रेम, विद्वान, कृतज्ञ, शत्रूंवर मात करणारा, सुंदर डोळे आणि भाग्यवान; समुद्राशी संबंधित वस्तूंतून धन.
+9|14|138|sun exalted|planet:sun:dignity:exalted|career|shubh|0|उच्च सूर्य: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|sun in own sign, during its mahadasha|planet:sun:dignity:own,dasha:maha:sun|property|shubh|0|सूर्याच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|sun in a friend's sign, during its mahadasha|planet:sun:dignity:friend,dasha:maha:sun|general|shubh|0|सूर्याच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|sun in an enemy's sign, during its mahadasha|planet:sun:dignity:enemy,dasha:maha:sun|general|ashubh|0|सूर्याच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|sun debilitated, during its mahadasha|planet:sun:dignity:debilitated,dasha:maha:sun|career|ashubh|0|सूर्याच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|14|138|moon exalted|planet:moon:dignity:exalted|career|shubh|0|उच्च चंद्र: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|moon in own sign, during its mahadasha|planet:moon:dignity:own,dasha:maha:moon|property|shubh|0|चंद्राच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|moon in a friend's sign, during its mahadasha|planet:moon:dignity:friend,dasha:maha:moon|general|shubh|0|चंद्राच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|moon in an enemy's sign, during its mahadasha|planet:moon:dignity:enemy,dasha:maha:moon|general|ashubh|0|चंद्राच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|moon debilitated, during its mahadasha|planet:moon:dignity:debilitated,dasha:maha:moon|career|ashubh|0|चंद्राच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|moon combust, during its mahadasha|planet:moon:combust,dasha:maha:moon|longevity|ashubh|1|अस्त चंद्राच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|14|138|mars exalted|planet:mars:dignity:exalted|career|shubh|0|उच्च मंगळ: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|mars in own sign, during its mahadasha|planet:mars:dignity:own,dasha:maha:mars|property|shubh|0|मंगळाच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|mars in a friend's sign, during its mahadasha|planet:mars:dignity:friend,dasha:maha:mars|general|shubh|0|मंगळाच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|mars in an enemy's sign, during its mahadasha|planet:mars:dignity:enemy,dasha:maha:mars|general|ashubh|0|मंगळाच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|mars debilitated, during its mahadasha|planet:mars:dignity:debilitated,dasha:maha:mars|career|ashubh|0|मंगळाच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|mars combust, during its mahadasha|planet:mars:combust,dasha:maha:mars|longevity|ashubh|1|अस्त मंगळाच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|20|140|mars retrograde|planet:mars:retro|general|shubh|0|वक्री मंगळ शत्रुराशीत किंवा नीच असला तरी उच्च ग्रहासारखे शुभ फल देतो.
+9|14|138|mercury exalted|planet:mercury:dignity:exalted|career|shubh|0|उच्च बुध: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|mercury in own sign, during its mahadasha|planet:mercury:dignity:own,dasha:maha:mercury|property|shubh|0|बुधाच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|mercury in a friend's sign, during its mahadasha|planet:mercury:dignity:friend,dasha:maha:mercury|general|shubh|0|बुधाच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|mercury in an enemy's sign, during its mahadasha|planet:mercury:dignity:enemy,dasha:maha:mercury|general|ashubh|0|बुधाच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|mercury debilitated, during its mahadasha|planet:mercury:dignity:debilitated,dasha:maha:mercury|career|ashubh|0|बुधाच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|mercury combust, during its mahadasha|planet:mercury:combust,dasha:maha:mercury|longevity|ashubh|1|अस्त बुधाच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|20|140|mercury retrograde|planet:mercury:retro|general|shubh|0|वक्री बुध शत्रुराशीत किंवा नीच असला तरी उच्च ग्रहासारखे शुभ फल देतो.
+9|14|138|jupiter exalted|planet:jupiter:dignity:exalted|career|shubh|0|उच्च गुरू: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|jupiter in own sign, during its mahadasha|planet:jupiter:dignity:own,dasha:maha:jupiter|property|shubh|0|गुरूच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|jupiter in a friend's sign, during its mahadasha|planet:jupiter:dignity:friend,dasha:maha:jupiter|general|shubh|0|गुरूच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|jupiter in an enemy's sign, during its mahadasha|planet:jupiter:dignity:enemy,dasha:maha:jupiter|general|ashubh|0|गुरूच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|jupiter debilitated, during its mahadasha|planet:jupiter:dignity:debilitated,dasha:maha:jupiter|career|ashubh|0|गुरूच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|jupiter combust, during its mahadasha|planet:jupiter:combust,dasha:maha:jupiter|longevity|ashubh|1|अस्त गुरूच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|20|140|jupiter retrograde|planet:jupiter:retro|general|shubh|0|वक्री गुरू शत्रुराशीत किंवा नीच असला तरी उच्च ग्रहासारखे शुभ फल देतो.
+9|14|138|venus exalted|planet:venus:dignity:exalted|career|shubh|0|उच्च शुक्र: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|venus in own sign, during its mahadasha|planet:venus:dignity:own,dasha:maha:venus|property|shubh|0|शुक्राच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|venus in a friend's sign, during its mahadasha|planet:venus:dignity:friend,dasha:maha:venus|general|shubh|0|शुक्राच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|venus in an enemy's sign, during its mahadasha|planet:venus:dignity:enemy,dasha:maha:venus|general|ashubh|0|शुक्राच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|venus debilitated, during its mahadasha|planet:venus:dignity:debilitated,dasha:maha:venus|career|ashubh|0|शुक्राच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|venus combust, during its mahadasha|planet:venus:combust,dasha:maha:venus|longevity|ashubh|1|अस्त शुक्राच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|20|140|venus retrograde|planet:venus:retro|general|shubh|0|वक्री शुक्र शत्रुराशीत किंवा नीच असला तरी उच्च ग्रहासारखे शुभ फल देतो.
+9|14|138|saturn exalted|planet:saturn:dignity:exalted|career|shubh|0|उच्च शनी: मोठा अधिकार, राजांकडून प्रशंसा, धनसंपत्ती आणि उत्तम गुण; नीती, कीर्ती, पराक्रम व दानशीलतेत चमकणारा.
+9|15|139|saturn in own sign, during its mahadasha|planet:saturn:dignity:own,dasha:maha:saturn|property|shubh|0|शनीच्या दशेत धनवान व्यक्तीच्या मदतीने सत्ता व बळ, स्थिर निवास, नवे घर व सुपीक जमीन, लोकांत सन्मान आणि हरवलेले परत मिळणे.
+9|16|139|saturn in a friend's sign, during its mahadasha|planet:saturn:dignity:friend,dasha:maha:saturn|general|shubh|0|शनीच्या दशेत मित्रांच्या मदतीने यश, नव्या मैत्री, चांगली संतती-पत्नी-धनधान्य आणि सर्वांकडून मदत.
+9|17|139|saturn in an enemy's sign, during its mahadasha|planet:saturn:dignity:enemy,dasha:maha:saturn|general|ashubh|0|शनीच्या दशेत मन हीन विचारांकडे, दुसऱ्यांच्या आश्रयाने राहण्याची वेळ, आर्थिक तंगी, शत्रूंचा त्रास; जुने मित्रही विरोधात जाऊ शकतात.
+9|18|140|saturn debilitated, during its mahadasha|planet:saturn:dignity:debilitated,dasha:maha:saturn|career|ashubh|0|शनीच्या दशेत पदावनती, अपमान, कर्ज, हलक्या लोकांची मदत घ्यावी लागणे, गैरसोयीचे राहणे आणि निष्फळ धावपळ.
+9|19|140|saturn combust, during its mahadasha|planet:saturn:combust,dasha:maha:saturn|longevity|ashubh|1|अस्त शनीच्या दशेत गंभीर संकटे, पत्नी-संतती-धनाला धोका, अनावश्यक भांडणे, लोकांचा रोष आणि अपमान.
+9|20|140|saturn retrograde|planet:saturn:retro|general|shubh|0|वक्री शनी शत्रुराशीत किंवा नीच असला तरी उच्च ग्रहासारखे शुभ फल देतो.

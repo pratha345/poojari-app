@@ -1,0 +1,142 @@
+{
+ "usage": {
+  "input_tokens": 3300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2140,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 3300,
+    "output_tokens": 3143,
+    "cache_read_input_tokens": 2140,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 3143,
+  "output_tokens_details": {
+   "thinking_tokens": 780
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 6,
+   "sloka": "26-27",
+   "page": 92,
+   "condition_en": "Saraswati Yoga: Venus, Jupiter and Mercury in kendra, trikona or the 2nd house, with Jupiter strong and in exaltation, own or friendly sign",
+   "tags": [],
+   "unmatched_reason": "Requires OR of kendra/trikona/2nd house placements for a group of planets plus a dignity OR and a strength condition",
+   "domain": "education",
+   "polarity": "shubh",
+   "effect_mr": "जातक अतिशय बुद्धिमान असून नाट्य, गद्य, काव्य, गणित व शास्त्रव्याख्येत निपुण असतो. त्याची कीर्ती दूरवर पसरते, तो खूप धनवान, पत्नी-संततीने युक्त व राजांकडून सन्मानित असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "28-29",
+   "page": 93,
+   "condition_en": "Srikantha Yoga: lagna lord, Sun and Moon in kendra or trikona, in exaltation, own or friendly signs",
+   "tags": [],
+   "unmatched_reason": "Requires OR of kendra/trikona houses and OR of dignities for multiple planets",
+   "domain": "spirituality",
+   "polarity": "shubh",
+   "effect_mr": "जातक रुद्राक्ष व भस्म धारण करणारा, उदार आणि सदैव शिवाचे ध्यान करणारा असतो. तो विधिपूर्वक शिवपूजा करतो, सज्जनांना मदत करतो, इतरांच्या धर्माविषयी द्वेष ठेवत नाही आणि प्रभावशाली होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "28, 30",
+   "page": 94,
+   "condition_en": "Srinatha Yoga: Venus, 9th lord and Mercury in kendra or trikona, in exaltation, own or friendly signs",
+   "tags": [],
+   "unmatched_reason": "Requires OR of kendra/trikona houses and OR of dignities for multiple planets",
+   "domain": "spirituality",
+   "polarity": "shubh",
+   "effect_mr": "जातक धनवान, तेजस्वी व मधुर-विनोदी बोलण्यात कुशल असतो. तो नारायणाचा भक्त असून सज्जनांसह नामस्मरण करतो, त्याला चांगली पत्नी व पुत्र लाभतात आणि तो सर्वांना प्रिय असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "28, 31",
+   "page": 94,
+   "condition_en": "Virinchi Yoga: Jupiter, 5th lord and Saturn in kendra or trikona, in exaltation, own or friendly signs",
+   "tags": [],
+   "unmatched_reason": "Requires OR of kendra/trikona houses and OR of dignities for multiple planets",
+   "domain": "spirituality",
+   "polarity": "shubh",
+   "effect_mr": "जातक ब्रह्मज्ञानात रमलेला, अतिशय बुद्धिमान, वेदमार्गाचे पालन करणारा व सद्गुणी असतो. त्याला चांगले शिष्य, धन, पत्नी व पुत्र लाभतात; तो दीर्घायुषी, संयमी व राजांकडून वंदित असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "32-33",
+   "page": 96,
+   "condition_en": "Dainya Yoga: exchange of signs (parivartana) involving the lord of the 6th, 8th or 12th with another house lord",
+   "tags": [],
+   "unmatched_reason": "OR of 30 specific lord-exchange combinations; parivartana subtype not expressible as a single tag set",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "जातक अविचारी, इतरांची निंदा करणारा व पापकर्मे करणारा असू शकतो. शत्रूंकडून त्रास होतो, बोलणे कटू असते, मन अस्थिर राहते आणि कामांत अडथळे येतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "32-33",
+   "page": 96,
+   "condition_en": "Khala Yoga: exchange of signs between the 3rd lord and the lord of the 1st, 2nd, 4th, 5th, 7th, 9th, 10th or 11th",
+   "tags": [],
+   "unmatched_reason": "OR of 8 specific lord-exchange combinations; parivartana subtype not expressible as a single tag set",
+   "domain": "general",
+   "polarity": "mishra",
+   "effect_mr": "जातक कधी मार्ग चुकतो तर कधी सौम्य बोलतो. कधी सर्व प्रकारची समृद्धी मिळते, तर कधी दारिद्र्य व दुःख सहन करावे लागते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "32, 34",
+   "page": 97,
+   "condition_en": "Maha Yoga: exchange of signs among the lords of the 1st, 2nd, 4th, 5th, 7th, 9th, 10th and 11th",
+   "tags": [],
+   "unmatched_reason": "OR of 28 specific lord-exchange combinations; parivartana subtype not expressible as a single tag set",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक लक्ष्मीकृपेने संपन्न, अधिकारी व धनवान असतो. त्याला राजाकडून भेटी व अधिकार मिळतात आणि वाहने, संपत्ती व संतती लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "35-36",
+   "page": 97,
+   "condition_en": "Kahala Yoga: lord of the sign occupied by the lagna lord is in exaltation or own sign in a kendra or trikona",
+   "tags": [],
+   "unmatched_reason": "Dispositor-of-lagna-lord condition with OR of dignities and OR of kendra/trikona houses",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातकाची चांगली प्रगती होते; तो सज्जन, परोपकारी, दयाळू व शुभ स्वभावाचा असतो आणि लोक त्याचा आदर करतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "35-36",
+   "page": 97,
+   "condition_en": "Parvata Yoga: the dispositor of the lagna lord's sign similarly placed in exaltation or own sign in a kendra or trikona (as stated in text)",
+   "tags": [],
+   "unmatched_reason": "Dispositor-based condition with OR of dignities and OR of kendra/trikona houses",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातकाला कायमस्वरूपी धन व सुख लाभते. तो चिरकाल हित करणारी कामे करतो आणि भूमीचा अधिपती होतो.",
+   "sensitive": false
+  }
+ ]
+}

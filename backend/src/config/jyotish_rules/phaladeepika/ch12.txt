@@ -1,0 +1,21 @@
+# Phaladeepika ch. 12: children (5th house)
+12|3|153|5th house is Simha (Mesha lagna): an "alpa-putra" sign|lagna:sign:0|children|ashubh|0|पंचम स्थानी सिंह रास "अल्पसंतती" राशी: संतती कमी आणि उशिरा होण्याची शक्यता.
+12|3|153|5th house is Kanya (Vrishabha lagna): an "alpa-putra" sign|lagna:sign:1|children|ashubh|0|पंचम स्थानी कन्या रास "अल्पसंतती" राशी: संतती कमी आणि उशिरा होण्याची शक्यता.
+12|3|153|5th house is Vrishchika (Karka lagna): an "alpa-putra" sign|lagna:sign:3|children|ashubh|0|पंचम स्थानी वृश्चिक रास "अल्पसंतती" राशी: संतती कमी आणि उशिरा होण्याची शक्यता.
+12|5|154|Saturn in the 5th house in Karka (Meena lagna)|lagna:sign:11,planet:saturn:house:5|children|shubh|0|पंचमात कर्केचा शनी असल्यास अनेक संतती.
+12|5|154|Moon in the 5th house in Karka (Meena lagna)|lagna:sign:11,planet:moon:house:5|children|ashubh|0|पंचमात कर्केचा चंद्र असल्यास संतती फार नसते.
+12|5|154|Mercury in the 5th house in Karka (Meena lagna)|lagna:sign:11,planet:mercury:house:5|children|ashubh|0|पंचमात कर्केचा बुध असल्यास संतती फार नसते.
+12|5|154|Jupiter in the 5th house in Karka (Meena lagna)|lagna:sign:11,planet:jupiter:house:5|children|mishra|0|पंचमात कर्केचा गुरू असल्यास कन्यासंतती अधिक.
+12|5|154|Sun alone in the 5th house in Karka (Meena lagna)|lagna:sign:11,planet:sun:house:5|children|mishra|0|पंचमात कर्केचा सूर्य (एकटा) असल्यास दुसऱ्या विवाहातून संततीचा योग सांगितला आहे.
+12|9|155|Lord of the 5th in the 6th house|lord:5:house:6|children|ashubh|1|पंचमेश दुःस्थानी (षष्ठात): संततीबाबत मोठ्या अडचणी; उपासना-उपाय सुचवले आहेत.
+12|9|155|Lord of the 5th in the 8th house|lord:5:house:8|children|ashubh|1|पंचमेश दुःस्थानी (अष्टमात): संततीबाबत मोठ्या अडचणी; उपासना-उपाय सुचवले आहेत.
+12|9|155|Lord of the 5th in the 12th house|lord:5:house:12|children|ashubh|1|पंचमेश दुःस्थानी (व्ययात): संततीबाबत मोठ्या अडचणी; उपासना-उपाय सुचवले आहेत.
+12|22|162|Rahu in the 5th house (cause of delay in progeny)|planet:rahu:house:5|children|ashubh|0|संततीस विलंबाचे कारण सर्पदोष मानले आहे; नागप्रतिष्ठा व नागपूजा हा उपाय सांगितला आहे.
+12|22|162|Ketu in the 5th house (cause of delay in progeny)|planet:ketu:house:5|children|ashubh|0|संततीस विलंबाचे कारण ब्राह्मणशाप मानले आहे; दान, जप व सत्कर्मे हा उपाय.
+12|24|162|Remedies for progeny|-general remedies, no chart condition|children|shubh|0|संततीसाठी उपाय: रामेश्वर तीर्थस्नान, सत्पुरुषांची कथा-श्रवण, शिवपूजा, विष्णुव्रत, दान, श्राद्ध आणि नागप्रतिष्ठा.
+12|25|163|Mahadasha of the lord of the 5th|dasha:maha:lord_of:5|children|shubh|0|पंचमेशाच्या दशेत संतती-प्राप्तीचा योग.
+12|25|163|Antardasha of the lord of the 5th|dasha:antar:lord_of:5|children|shubh|0|पंचमेशाच्या अंतर्दशेत संतती-प्राप्तीची शक्यता.
+12|25|163|Mahadasha of Jupiter|dasha:maha:jupiter|children|shubh|0|गुरू संततीकारक; त्याच्या दशेत संतती-प्राप्तीचा योग.
+12|25|163|Mahadasha of a planet placed in the 5th house|dasha:maha:in_house:5|children|shubh|0|पंचमातील ग्रहाच्या दशेत संतती-प्राप्तीचा योग.
+12|25|163|Mahadasha of the lagna lord|dasha:maha:lord_of:1|children|shubh|0|लग्नेशाच्या दशेत संतती-प्राप्तीचा योग (पंचमेश व गुरूची स्थितीही पाहावी).
+12|1|152|Lords of lagna and 5th together, exchanged, or in mutual aspect|-needs association between two house lords|children|shubh|0|लग्नेश व पंचमेश यांचा युती, परिवर्तन किंवा परस्पर दृष्टी संबंध असल्यास संतती निश्चित.

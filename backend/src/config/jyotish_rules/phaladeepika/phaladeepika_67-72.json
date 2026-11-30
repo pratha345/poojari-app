@@ -1,0 +1,130 @@
+{
+ "usage": {
+  "input_tokens": 2966,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2140,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 2966,
+    "output_tokens": 2328,
+    "cache_read_input_tokens": 2140,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 2328,
+  "output_tokens_details": {
+   "thinking_tokens": 732
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 3,
+   "sloka": "14",
+   "page": 67,
+   "condition_en": "Rising decanate in a dual sign: the 1st decanate is bad, the 2nd moderate, the 3rd good",
+   "tags": [],
+   "unmatched_reason": "Depends on the rising decanate (drekkana) of the lagna, which is not in the tag vocabulary",
+   "domain": "general",
+   "polarity": "mishra",
+   "effect_mr": "द्विस्वभाव राशीचे लग्न असल्यास पहिला द्रेष्काण उदित असेल तर फळ हीन, दुसरा असेल तर मध्यम आणि तिसरा असेल तर उत्तम मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "14",
+   "page": 67,
+   "condition_en": "Rising decanate in a moveable sign: the 1st decanate is good, the 2nd moderate, the 3rd bad",
+   "tags": [],
+   "unmatched_reason": "Depends on the rising decanate (drekkana) of the lagna, which is not in the tag vocabulary",
+   "domain": "general",
+   "polarity": "mishra",
+   "effect_mr": "चर राशीचे लग्न असल्यास पहिला द्रेष्काण उदित असेल तर फळ उत्तम, दुसरा असेल तर मध्यम आणि तिसरा असेल तर हीन मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "14",
+   "page": 67,
+   "condition_en": "Rising decanate in a fixed sign: the 1st decanate is bad, the 2nd good, the 3rd mixed",
+   "tags": [],
+   "unmatched_reason": "Depends on the rising decanate (drekkana) of the lagna, which is not in the tag vocabulary",
+   "domain": "general",
+   "polarity": "mishra",
+   "effect_mr": "स्थिर राशीचे लग्न असल्यास पहिला द्रेष्काण उदित असेल तर फळ हीन, दुसरा असेल तर चांगले आणि तिसरा असेल तर मिश्र मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "15",
+   "page": 67,
+   "condition_en": "Lord of the rising decanate in his own varga, or with a benefic, or in exaltation or a friendly sign; likewise a strong lord of the rising trimsamsa, dwadasamsa or hora",
+   "tags": [],
+   "unmatched_reason": "Involves divisional-chart lords, benefic association, strength and OR-alternatives",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातक सर्व सद्गुणांनी युक्त, शुद्ध आचरणाचा, हुशार, दीर्घायुषी, दयाळू आणि धनवान होतो. त्याला संतती लाभते, त्याची मोठी कीर्ती होते आणि तो राजेशाही सुखे भोगतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "17",
+   "page": 68,
+   "condition_en": "Moon in her own or a friend's decanate",
+   "tags": [],
+   "unmatched_reason": "Decanate (drekkana) placement is not in the tag vocabulary",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक दिसायला सुंदर आणि चांगल्या गुणांनी युक्त असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "17",
+   "page": 68,
+   "condition_en": "Moon in an Uttamavarga",
+   "tags": [],
+   "unmatched_reason": "Uttamavarga (divisional dignity) is not in the tag vocabulary",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "जातक अतिशय भाग्यवान होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "17",
+   "page": 68,
+   "condition_en": "Planets in their own trimsamsas",
+   "tags": [],
+   "unmatched_reason": "Trimsamsa placement is not in the tag vocabulary",
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "असे ग्रह कारक म्हणून त्यांना सांगितलेली सर्व फळे पूर्णपणे देतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 3,
+   "sloka": "17",
+   "page": 68,
+   "condition_en": "At least one planet in his own or exaltation sign, aspected by or associated with a friendly planet",
+   "tags": [],
+   "unmatched_reason": "Applies to any planet, with OR-alternatives and a friendly-planet condition that cannot be tagged generically",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "जातक धनसंपन्न असा राजा किंवा राजासमान अधिकार असलेला होतो.",
+   "sensitive": false
+  }
+ ]
+}

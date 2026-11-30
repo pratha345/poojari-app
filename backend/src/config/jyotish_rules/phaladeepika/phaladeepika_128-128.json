@@ -1,0 +1,160 @@
+{
+ "usage": {
+  "input_tokens": 556,
+  "cache_creation_input_tokens": 2110,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 2110,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 556,
+    "output_tokens": 1649,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2110,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2110,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 1649,
+  "output_tokens_details": {
+   "thinking_tokens": 183
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 9th house",
+   "tags": [
+    "planet:venus:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "shubh",
+   "effect_mr": "पत्नी, मित्र आणि संतती यांचे सुख लाभते. राजकृपेने समृद्धी येते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 10th house",
+   "tags": [
+    "planet:venus:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती दूरवर प्रसिद्ध होते आणि तिला मित्र असतात. ती अधिकारपदावर राहून सुखाने कार्यरत असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 11th house",
+   "tags": [
+    "planet:venus:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती श्रीमंत होते आणि तिला अनेक सुखसोयी लाभतात. परस्त्रियांच्या सहवासाची आवड असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 12th house",
+   "tags": [
+    "planet:venus:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्तीला शृंगारसुख, धन आणि वैभव प्राप्त होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in its exaltation sign",
+   "tags": [
+    "planet:saturn:house:1",
+    "planet:saturn:dignity:exalted"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती राजासमान किंवा नगराचा प्रमुख, अधिकारी होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in its own sign",
+   "tags": [
+    "planet:saturn:house:1",
+    "planet:saturn:dignity:own"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती राजासमान किंवा नगराचा प्रमुख, अधिकारी होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in a sign other than its exaltation or own sign",
+   "tags": [],
+   "unmatched_reason": "Requires negation of dignity (Saturn in lagna not exalted and not in own sign), not expressible in tag vocabulary",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "बालपणापासून दुःख व कष्ट भोगावे लागतात आणि दारिद्र्य येते. व्यक्ती अव्यवस्थित आणि आळशी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "21",
+   "page": 128,
+   "condition_en": "Saturn in the 2nd house",
+   "tags": [
+    "planet:saturn:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "mishra",
+   "effect_mr": "चेहरा कुरूप असतो, सुरुवातीला धनाभाव आणि वाईट मार्गाकडे कल असतो. पुढील वयात परदेशात राहून वाहन, धन व सुखे मिळतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "21",
+   "page": 128,
+   "condition_en": "Saturn in the 3rd house",
+   "tags": [
+    "planet:saturn:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "व्यक्ती अत्यंत बुद्धिमान, उदार दाता आणि पत्नीसह सुखी असते. मात्र ती निष्क्रिय आणि दुःखाने ग्रस्त राहते.",
+   "sensitive": false
+  }
+ ]
+}

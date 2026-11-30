@@ -1,0 +1,328 @@
+{
+ "usage": {
+  "input_tokens": 3029,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 2140,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 3029,
+    "output_tokens": 4881,
+    "cache_read_input_tokens": 2140,
+    "cache_creation_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 4881,
+  "output_tokens_details": {
+   "thinking_tokens": 677
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Lord of the navamsa occupied by the 10th lord is strong",
+   "tags": [],
+   "unmatched_reason": "Depends on navamsa and planetary strength",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "फारसे कष्ट न करता धनप्राप्ती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Lord of the navamsa occupied by the 10th lord is weak",
+   "tags": [],
+   "unmatched_reason": "Depends on navamsa and planetary weakness",
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "धनप्राप्ती अल्प प्रमाणातच होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Sign of the 10th house (or navamsa of the 10th lord) is occupied or aspected by its own lord, or that navamsa is a fixed sign",
+   "tags": [],
+   "unmatched_reason": "Involves navamsa, fixed-sign condition and OR-alternatives",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "जातक स्वतःच्या देशातच कमाई करतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 5,
+   "sloka": "9",
+   "page": 82,
+   "condition_en": "Sign of the 10th house (or navamsa of the 10th lord) is occupied or aspected by planets other than its lord",
+   "tags": [],
+   "unmatched_reason": "Involves navamsa and generic other-planet occupation/aspect",
+   "domain": "career",
+   "polarity": "mishra",
+   "effect_mr": "जातक आपल्या मूळ देशाबाहेरील ठिकाणी कमाई करतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "2",
+   "page": 83,
+   "condition_en": "Ruchaka yoga: Mars in a kendra in own or exaltation sign",
+   "tags": [
+    "yoga:ruchaka"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक शूर, बलवान, शत्रूंवर विजय मिळवणारा, धाडसी कृत्यांतून धन मिळवणारा, सेनापती व कीर्तिमान होतो; मात्र काहीसा गर्विष्ठ असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "2",
+   "page": 83,
+   "condition_en": "Bhadra yoga: Mercury in a kendra in own or exaltation sign",
+   "tags": [
+    "yoga:bhadra"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक दीर्घायुषी, तीक्ष्ण बुद्धीचा, स्वच्छ, विद्वानांकडून प्रशंसित, अतिशय धनवान व सभेत उत्तम बोलणारा नेता होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "3",
+   "page": 83,
+   "condition_en": "Hamsa yoga: Jupiter in a kendra in own or exaltation sign",
+   "tags": [
+    "yoga:hamsa"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सज्जनांकडून प्रशंसित राजा, सुंदर देहाचा, उत्तम भोजन करणारा व धर्मनिष्ठ असतो; हातापायांवर शंख, पद्म आदी शुभ रेषा असतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "3",
+   "page": 83,
+   "condition_en": "Malavya yoga: Venus in a kendra in own or exaltation sign",
+   "tags": [
+    "yoga:malavya"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक बळकट अंगाचा, दृढनिश्चयी, धनवान, पत्नी-संतती व भाग्ययुक्त, सुखोपभोगी, उत्तम वाहने असलेला, विद्वान व प्रसिद्ध होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "4",
+   "page": 84,
+   "condition_en": "Shasha yoga: Saturn in a kendra in own or exaltation sign",
+   "tags": [
+    "yoga:shasha"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "जातक सर्वमान्य, चांगले सेवक असलेला, बलवान, गावप्रमुख किंवा राजा व सुखी असतो; परंतु स्वभावाने दुष्ट, परस्त्रीसंबंध ठेवणारा व इतरांचे धन हडपणारा असू शकतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "4",
+   "page": 84,
+   "condition_en": "One, two, three, four or all five Mahapurusha yogas present (from lagna or Moon)",
+   "tags": [],
+   "unmatched_reason": "Count of yogas, also reckoned from the Moon",
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "योगांच्या संख्येनुसार जातक क्रमशः भाग्यवान, राजासमान, राजा, सम्राट किंवा त्याहूनही श्रेष्ठ होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "6",
+   "page": 85,
+   "condition_en": "Sunapha yoga: planets other than Sun in 2nd from Moon",
+   "tags": [
+    "yoga:sunapha"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक राजा किंवा राजासमान, स्वकष्टार्जित संपत्ती असलेला आणि बुद्धी व धनासाठी प्रसिद्ध होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "6",
+   "page": 85,
+   "condition_en": "Anapha yoga: planets other than Sun in 12th from Moon",
+   "tags": [
+    "yoga:anapha"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सामर्थ्यवान, निरोगी, सुस्वभावी, प्रसिद्ध, सुखसोयींनी युक्त, चांगला पोशाख करणारा, समाधानी व सुखी असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "7",
+   "page": 85,
+   "condition_en": "Durudhara yoga: planets other than Sun in both 2nd and 12th from Moon",
+   "tags": [
+    "yoga:durudhara"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक जीवनातील सुखांचा उपभोग घेणारा, भरपूर धन व वाहने असलेला, उदार आणि निष्ठावान सेवकांनी युक्त असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "7",
+   "page": 85,
+   "condition_en": "Kemadruma yoga: no planets (other than Sun) in 2nd or 12th from Moon",
+   "tags": [
+    "yoga:kemadruma"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "राजघराण्यात जन्मला तरी जातक अप्रसिद्ध, दुःखी, दरिद्री, हलकी कामे करणारा व वाईट प्रवृत्तीचा होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "9",
+   "page": 86,
+   "condition_en": "Subha-vesi: benefics other than Moon in 2nd from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group in 2nd from Sun",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक अतिशय देखणा, सुखी, पुण्यवान, शूर, सद्गुणी व राजा होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "9",
+   "page": 86,
+   "condition_en": "Subha-vasi: benefics other than Moon in 12th from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group in 12th from Sun",
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "जातक प्रसिद्ध, सर्वांना प्रिय, अतिशय समृद्ध, उदार आणि राजाचा आवडता होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "9",
+   "page": 86,
+   "condition_en": "Subha-ubhayachari: benefics other than Moon in both 2nd and 12th from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group on both sides of Sun",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सुंदर अंगाचा, मधुरभाषी, वक्ता, लोकांना आनंद देणारा, प्रसिद्ध व धनवान होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "10",
+   "page": 87,
+   "condition_en": "Asubha-vesi: malefics in 2nd from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires malefic group in 2nd from Sun",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "जातक इतरांची अन्यायाने निंदा करणारा, तेज गमावलेला, नीच लोकांच्या संगतीत राहणारा व दुष्ट स्वभावाचा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "10",
+   "page": 87,
+   "condition_en": "Asubha-vasi: malefics in 12th from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires malefic group in 12th from Sun",
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "जातक कपटी, इतरांना शिव्या देणारा, दुष्टांशी मैत्री करणारा व अनीतीने वागणारा असतो, तरी शास्त्रांचे दाखले देतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "10",
+   "page": 87,
+   "condition_en": "Asubha-ubhayachari: malefics in both 2nd and 12th from Sun",
+   "tags": [],
+   "unmatched_reason": "Requires malefic group on both sides of Sun",
+   "domain": "general",
+   "polarity": "ashubh",
+   "effect_mr": "सार्वजनिक अपमानामुळे जातक मनाने खूप व्यथित होतो आणि विद्या, धन व भाग्य यांपासून वंचित राहतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "11",
+   "page": 87,
+   "condition_en": "Subhakartari: benefics in both 2nd and 12th from lagna",
+   "tags": [],
+   "unmatched_reason": "Requires benefic group in 2nd and 12th",
+   "domain": "health",
+   "polarity": "shubh",
+   "effect_mr": "जातक दीर्घायुषी, निर्भय, रोगमुक्त, शत्रूरहित, सुखी व धनवान असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 6,
+   "sloka": "11",
+   "page": 87,
+   "condition_en": "Papakartari: malefics in both 2nd and 12th from lagna",
+   "tags": [],
+   "unmatched_reason": "Requires malefic group in 2nd and 12th",
+   "domain": "longevity",
+   "polarity": "ashubh",
+   "effect_mr": "जातक दरिद्री, अशुद्ध, दुःखी, पत्नी-संततीपासून वंचित, एखाद्या अवयवाने विकल व अल्पायुषी असू शकतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 6,
+   "sloka": "12",
+   "page": 87,
+   "condition_en": "Amala yoga",
+   "tags": [],
+   "unmatched_reason": "Amala yoga is not in the tag vocabulary and its definition is not on these pages",
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "जातक सद्गुणी, धार्मिक, दयाळू, भाग्यवान, सौम्य, मधुरभाषी, राजाकडून सन्मानित व धनवान असतो.",
+   "sensitive": false
+  }
+ ]
+}

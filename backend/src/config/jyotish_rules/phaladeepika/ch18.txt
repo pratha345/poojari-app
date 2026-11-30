@@ -1,0 +1,92 @@
+18|1|220|sun and moon in the same house|conj:sun:moon|career|mishra|0|यंत्रे आणि दगडकाम यांत कुशल.
+18|1|220|sun and mars in the same house|conj:sun:mars|personality|ashubh|0|चुकीच्या कृत्यांकडे कल.
+18|1|220|sun and mercury in the same house|conj:sun:mercury|education|shubh|0|हुशार, बुद्धिमान, प्रसिद्ध व सुखी.
+18|1|220|sun and jupiter in the same house|conj:sun:jupiter|personality|mishra|0|स्वभावात कठोरता, पण इतरांना मदत करण्यात रस.
+18|1|220|sun and venus in the same house|conj:sun:venus|career|mishra|0|अभिनय किंवा शस्त्रांशी संबंधित कामातून धनार्जन.
+18|1|220|sun and saturn in the same house|conj:sun:saturn|career|mishra|0|धातुकाम किंवा मातीच्या भांड्यांच्या कामात कुशल.
+18|2|220|moon and mars in the same house|conj:moon:mars|career|mishra|0|अवजारे, शेती-औजारे, पेये व मातीची भांडी यांच्या व्यापाराकडे कल; आईशी मतभेद.
+18|2|220|moon and mercury in the same house|conj:moon:mercury|personality|shubh|0|गोड व नम्र बोलणारा, अर्थ लावण्यात हुशार, भाग्यवान व प्रसिद्ध.
+18|2|221|moon and jupiter in the same house|conj:moon:jupiter|wealth|shubh|0|शत्रूंवर मात करणारा, कुळाचा प्रमुख व धनवान; मात्र मन थोडे चंचल.
+18|2|221|moon and venus in the same house|conj:moon:venus|career|mishra|0|विणकाम, शिवणकाम व वस्त्ररंगाई यांत कुशल.
+18|3|221|mars and mercury in the same house|conj:mars:mercury|career|mishra|0|औषधी वनस्पती, तेल व औषधांचा व्यापार; कुस्ती-मुष्टियुद्धात कुशल.
+18|3|221|mars and jupiter in the same house|conj:mars:jupiter|career|shubh|0|नगराचा प्रमुख, अधिकारी किंवा धनवान विद्वान.
+18|3|221|mars and venus in the same house|conj:mars:venus|personality|ashubh|0|पशुपालन किंवा कुस्ती यांत कुशल; परस्त्री व जुगाराकडे कल.
+18|3|221|mars and saturn in the same house|conj:mars:saturn|personality|ashubh|0|दुःखी, असत्य बोलणारा आणि लोकांकडून उपेक्षित.
+18|4|221|mercury and jupiter in the same house|conj:mercury:jupiter|career|shubh|0|संगीत व नृत्यकलेची आवड व जाण; कलाक्षेत्रात यश.
+18|4|221|mercury and venus in the same house|conj:mercury:venus|career|shubh|0|वक्ता, जमीनजुमला असलेला आणि सभेचा प्रमुख.
+18|4|222|mercury and saturn in the same house|conj:mercury:saturn|personality|ashubh|0|दुसऱ्यांना फसवण्याकडे आणि भोगविलासाकडे कल.
+18|4|222|jupiter and venus in the same house|conj:jupiter:venus|education|shubh|0|उत्तम विद्या, धन, पत्नी आणि अनेक सद्गुण.
+18|4|222|jupiter and saturn in the same house|conj:jupiter:saturn|career|mishra|0|केशकर्तन, कुंभारकाम किंवा स्वयंपाक अशा व्यवसायांकडे कल.
+18|5|222|venus and saturn in the same house|conj:venus:saturn|wealth|mishra|0|दृष्टी कमकुवत; विवाहानंतर आर्थिक प्रगती; लेखन व चित्रकलेत कुशल.
+18|6|222|Moon in sign 0 aspected by mars|moon:sign:0,aspect:mars:planet:moon|personality|shubh|0|मेष राशीतील चंद्रावर मंगळाची दृष्टी: राजासमान अधिकार.
+18|6|222|Moon in sign 0 aspected by mercury|moon:sign:0,aspect:mercury:planet:moon|personality|shubh|0|मेष राशीतील चंद्रावर बुधाची दृष्टी: विद्वान.
+18|6|222|Moon in sign 0 aspected by jupiter|moon:sign:0,aspect:jupiter:planet:moon|personality|shubh|0|मेष राशीतील चंद्रावर गुरूची दृष्टी: राजासमान अधिकार.
+18|6|222|Moon in sign 0 aspected by venus|moon:sign:0,aspect:venus:planet:moon|personality|shubh|0|मेष राशीतील चंद्रावर शुक्राची दृष्टी: राजतुल्य वैभव.
+18|6|222|Moon in sign 0 aspected by saturn|moon:sign:0,aspect:saturn:planet:moon|personality|ashubh|0|मेष राशीतील चंद्रावर शनीची दृष्टी: चुकीच्या मार्गाकडे (चोरी इ.) कल.
+18|6|222|Moon in sign 0 aspected by sun|moon:sign:0,aspect:sun:planet:moon|personality|ashubh|0|मेष राशीतील चंद्रावर सूर्याची दृष्टी: दारिद्र्य.
+18|6|222|Moon in sign 1 aspected by mars|moon:sign:1,aspect:mars:planet:moon|personality|ashubh|0|वृषभ राशीतील चंद्रावर मंगळाची दृष्टी: दारिद्र्य.
+18|6|222|Moon in sign 1 aspected by mercury|moon:sign:1,aspect:mercury:planet:moon|personality|ashubh|0|वृषभ राशीतील चंद्रावर बुधाची दृष्टी: चुकीच्या मार्गाकडे (चोरी इ.) कल.
+18|6|222|Moon in sign 1 aspected by jupiter|moon:sign:1,aspect:jupiter:planet:moon|personality|shubh|0|वृषभ राशीतील चंद्रावर गुरूची दृष्टी: लोकांत सन्मान.
+18|6|222|Moon in sign 1 aspected by venus|moon:sign:1,aspect:venus:planet:moon|personality|shubh|0|वृषभ राशीतील चंद्रावर शुक्राची दृष्टी: राजासमान अधिकार.
+18|6|222|Moon in sign 1 aspected by saturn|moon:sign:1,aspect:saturn:planet:moon|personality|shubh|0|वृषभ राशीतील चंद्रावर शनीची दृष्टी: धनवान.
+18|6|222|Moon in sign 1 aspected by sun|moon:sign:1,aspect:sun:planet:moon|personality|mishra|0|वृषभ राशीतील चंद्रावर सूर्याची दृष्टी: सेवावृत्ती.
+18|7|223|Moon in sign 2 aspected by mars|moon:sign:2,aspect:mars:planet:moon|personality|mishra|0|मिथुन राशीतील चंद्रावर मंगळाची दृष्टी: लोखंडी वस्तूंचा व्यापार.
+18|7|223|Moon in sign 2 aspected by mercury|moon:sign:2,aspect:mercury:planet:moon|personality|shubh|0|मिथुन राशीतील चंद्रावर बुधाची दृष्टी: राजासमान अधिकार.
+18|7|223|Moon in sign 2 aspected by jupiter|moon:sign:2,aspect:jupiter:planet:moon|personality|shubh|0|मिथुन राशीतील चंद्रावर गुरूची दृष्टी: विद्वान.
+18|7|223|Moon in sign 2 aspected by venus|moon:sign:2,aspect:venus:planet:moon|personality|shubh|0|मिथुन राशीतील चंद्रावर शुक्राची दृष्टी: निर्भय.
+18|7|223|Moon in sign 2 aspected by saturn|moon:sign:2,aspect:saturn:planet:moon|personality|mishra|0|मिथुन राशीतील चंद्रावर शनीची दृष्टी: विणकाम व्यवसाय.
+18|7|223|Moon in sign 2 aspected by sun|moon:sign:2,aspect:sun:planet:moon|personality|ashubh|0|मिथुन राशीतील चंद्रावर सूर्याची दृष्टी: दारिद्र्य.
+18|7|223|Moon in sign 3 aspected by mars|moon:sign:3,aspect:mars:planet:moon|personality|mishra|0|कर्क राशीतील चंद्रावर मंगळाची दृष्टी: योद्धा, लढवय्या वृत्ती.
+18|7|223|Moon in sign 3 aspected by mercury|moon:sign:3,aspect:mercury:planet:moon|personality|shubh|0|कर्क राशीतील चंद्रावर बुधाची दृष्टी: विद्वान.
+18|7|223|Moon in sign 3 aspected by jupiter|moon:sign:3,aspect:jupiter:planet:moon|personality|shubh|0|कर्क राशीतील चंद्रावर गुरूची दृष्टी: ज्ञानी.
+18|7|223|Moon in sign 3 aspected by venus|moon:sign:3,aspect:venus:planet:moon|personality|shubh|0|कर्क राशीतील चंद्रावर शुक्राची दृष्टी: राजासमान अधिकार.
+18|7|223|Moon in sign 3 aspected by saturn|moon:sign:3,aspect:saturn:planet:moon|personality|mishra|0|कर्क राशीतील चंद्रावर शनीची दृष्टी: धातूंचा व्यापार.
+18|7|223|Moon in sign 3 aspected by sun|moon:sign:3,aspect:sun:planet:moon|personality|ashubh|0|कर्क राशीतील चंद्रावर सूर्याची दृष्टी: डोळ्यांचे विकार.
+18|8|223|Moon in sign 4 aspected by mars|moon:sign:4,aspect:mars:planet:moon|personality|shubh|0|सिंह राशीतील चंद्रावर मंगळाची दृष्टी: राजासमान अधिकार.
+18|8|223|Moon in sign 4 aspected by mercury|moon:sign:4,aspect:mercury:planet:moon|personality|shubh|0|सिंह राशीतील चंद्रावर बुधाची दृष्टी: ज्योतिषी.
+18|8|223|Moon in sign 4 aspected by jupiter|moon:sign:4,aspect:jupiter:planet:moon|personality|shubh|0|सिंह राशीतील चंद्रावर गुरूची दृष्टी: धनवान.
+18|8|223|Moon in sign 4 aspected by venus|moon:sign:4,aspect:venus:planet:moon|personality|shubh|0|सिंह राशीतील चंद्रावर शुक्राची दृष्टी: राजासमान अधिकार.
+18|8|223|Moon in sign 4 aspected by saturn|moon:sign:4,aspect:saturn:planet:moon|personality|mishra|0|सिंह राशीतील चंद्रावर शनीची दृष्टी: केशकर्तन व्यवसाय.
+18|8|223|Moon in sign 4 aspected by sun|moon:sign:4,aspect:sun:planet:moon|personality|shubh|0|सिंह राशीतील चंद्रावर सूर्याची दृष्टी: राजासमान अधिकार.
+18|8|223|Moon in sign 5 aspected by mars|moon:sign:5,aspect:mars:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर मंगळाची दृष्टी: हुशार.
+18|8|223|Moon in sign 5 aspected by mercury|moon:sign:5,aspect:mercury:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर बुधाची दृष्टी: राजासमान अधिकार.
+18|8|223|Moon in sign 5 aspected by jupiter|moon:sign:5,aspect:jupiter:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर गुरूची दृष्टी: सेनापतीसारखे नेतृत्व.
+18|8|223|Moon in sign 5 aspected by venus|moon:sign:5,aspect:venus:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर शुक्राची दृष्टी: सर्व कामांत कुशल.
+18|8|223|Moon in sign 5 aspected by saturn|moon:sign:5,aspect:saturn:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर शनीची दृष्टी: राजासमान अधिकार.
+18|8|223|Moon in sign 5 aspected by sun|moon:sign:5,aspect:sun:planet:moon|personality|shubh|0|कन्या राशीतील चंद्रावर सूर्याची दृष्टी: राजासमान अधिकार.
+18|9|223|Moon in sign 6 aspected by mars|moon:sign:6,aspect:mars:planet:moon|personality|ashubh|0|तुला राशीतील चंद्रावर मंगळाची दृष्टी: लबाडीकडे कल.
+18|9|223|Moon in sign 6 aspected by mercury|moon:sign:6,aspect:mercury:planet:moon|personality|shubh|0|तुला राशीतील चंद्रावर बुधाची दृष्टी: राजासमान अधिकार.
+18|9|223|Moon in sign 6 aspected by jupiter|moon:sign:6,aspect:jupiter:planet:moon|personality|mishra|0|तुला राशीतील चंद्रावर गुरूची दृष्टी: सुवर्णकाम व्यवसाय.
+18|9|223|Moon in sign 6 aspected by venus|moon:sign:6,aspect:venus:planet:moon|personality|mishra|0|तुला राशीतील चंद्रावर शुक्राची दृष्टी: व्यापारी.
+18|9|223|Moon in sign 6 aspected by saturn|moon:sign:6,aspect:saturn:planet:moon|personality|ashubh|0|तुला राशीतील चंद्रावर शनीची दृष्टी: चुगलखोरी.
+18|9|223|Moon in sign 6 aspected by sun|moon:sign:6,aspect:sun:planet:moon|personality|ashubh|0|तुला राशीतील चंद्रावर सूर्याची दृष्टी: दुष्टपणाकडे कल.
+18|9|223|Moon in sign 7 aspected by mars|moon:sign:7,aspect:mars:planet:moon|personality|shubh|0|वृश्चिक राशीतील चंद्रावर मंगळाची दृष्टी: राजासमान अधिकार.
+18|9|223|Moon in sign 7 aspected by mercury|moon:sign:7,aspect:mercury:planet:moon|personality|mishra|0|वृश्चिक राशीतील चंद्रावर बुधाची दृष्टी: जुळ्या संततीचा योग.
+18|9|223|Moon in sign 7 aspected by jupiter|moon:sign:7,aspect:jupiter:planet:moon|personality|shubh|0|वृश्चिक राशीतील चंद्रावर गुरूची दृष्टी: राजासमान अधिकार.
+18|9|223|Moon in sign 7 aspected by venus|moon:sign:7,aspect:venus:planet:moon|personality|mishra|0|वृश्चिक राशीतील चंद्रावर शुक्राची दृष्टी: धोबीकाम व्यवसाय.
+18|9|223|Moon in sign 7 aspected by saturn|moon:sign:7,aspect:saturn:planet:moon|personality|ashubh|0|वृश्चिक राशीतील चंद्रावर शनीची दृष्टी: अवयवात व्यंग.
+18|9|223|Moon in sign 7 aspected by sun|moon:sign:7,aspect:sun:planet:moon|personality|ashubh|0|वृश्चिक राशीतील चंद्रावर सूर्याची दृष्टी: धनाची कमतरता.
+18|10|224|Moon in sign 8 aspected by mars|moon:sign:8,aspect:mars:planet:moon|personality|ashubh|0|धनु राशीतील चंद्रावर मंगळाची दृष्टी: फसवणुकीकडे कल.
+18|10|224|Moon in sign 8 aspected by mercury|moon:sign:8,aspect:mercury:planet:moon|personality|shubh|0|धनु राशीतील चंद्रावर बुधाची दृष्टी: नातेवाइकांचा आधार.
+18|10|224|Moon in sign 8 aspected by jupiter|moon:sign:8,aspect:jupiter:planet:moon|personality|shubh|0|धनु राशीतील चंद्रावर गुरूची दृष्टी: मोठा अधिकार.
+18|10|224|Moon in sign 8 aspected by venus|moon:sign:8,aspect:venus:planet:moon|personality|shubh|0|धनु राशीतील चंद्रावर शुक्राची दृष्टी: अनेकांचा आधार.
+18|10|224|Moon in sign 8 aspected by saturn|moon:sign:8,aspect:saturn:planet:moon|personality|ashubh|0|धनु राशीतील चंद्रावर शनीची दृष्टी: लबाडीकडे कल.
+18|10|224|Moon in sign 8 aspected by sun|moon:sign:8,aspect:sun:planet:moon|personality|ashubh|0|धनु राशीतील चंद्रावर सूर्याची दृष्टी: गर्विष्ठपणा.
+18|10|224|Moon in sign 9 aspected by mars|moon:sign:9,aspect:mars:planet:moon|personality|shubh|0|मकर राशीतील चंद्रावर मंगळाची दृष्टी: राजासमान अधिकार.
+18|10|224|Moon in sign 9 aspected by mercury|moon:sign:9,aspect:mercury:planet:moon|personality|shubh|0|मकर राशीतील चंद्रावर बुधाची दृष्टी: राजासमान अधिकार.
+18|10|224|Moon in sign 9 aspected by jupiter|moon:sign:9,aspect:jupiter:planet:moon|personality|shubh|0|मकर राशीतील चंद्रावर गुरूची दृष्टी: राजासमान अधिकार.
+18|10|224|Moon in sign 9 aspected by venus|moon:sign:9,aspect:venus:planet:moon|personality|shubh|0|मकर राशीतील चंद्रावर शुक्राची दृष्टी: विद्वान किंवा धनवान.
+18|10|224|Moon in sign 9 aspected by saturn|moon:sign:9,aspect:saturn:planet:moon|personality|shubh|0|मकर राशीतील चंद्रावर शनीची दृष्टी: धनवान.
+18|10|224|Moon in sign 9 aspected by sun|moon:sign:9,aspect:sun:planet:moon|personality|ashubh|0|मकर राशीतील चंद्रावर सूर्याची दृष्टी: दारिद्र्य.
+18|11|224|Moon in sign 10 aspected by mars|moon:sign:10,aspect:mars:planet:moon|personality|ashubh|0|कुंभ राशीतील चंद्रावर मंगळाची दृष्टी: परस्त्रीकडे कल.
+18|11|224|Moon in sign 10 aspected by mercury|moon:sign:10,aspect:mercury:planet:moon|personality|shubh|0|कुंभ राशीतील चंद्रावर बुधाची दृष्टी: राजासमान अधिकार.
+18|11|224|Moon in sign 10 aspected by jupiter|moon:sign:10,aspect:jupiter:planet:moon|personality|shubh|0|कुंभ राशीतील चंद्रावर गुरूची दृष्टी: लोकांचा प्रमुख.
+18|11|224|Moon in sign 10 aspected by venus|moon:sign:10,aspect:venus:planet:moon|personality|ashubh|0|कुंभ राशीतील चंद्रावर शुक्राची दृष्टी: परस्त्रीकडे कल.
+18|11|224|Moon in sign 10 aspected by saturn|moon:sign:10,aspect:saturn:planet:moon|personality|shubh|0|कुंभ राशीतील चंद्रावर शनीची दृष्टी: श्रेष्ठ अधिकार.
+18|11|224|Moon in sign 10 aspected by sun|moon:sign:10,aspect:sun:planet:moon|personality|shubh|0|कुंभ राशीतील चंद्रावर सूर्याची दृष्टी: लोकांत सन्मान.
+18|11|224|Moon in sign 11 aspected by mars|moon:sign:11,aspect:mars:planet:moon|personality|ashubh|0|मीन राशीतील चंद्रावर मंगळाची दृष्टी: चुकीच्या कृत्यांकडे कल.
+18|11|224|Moon in sign 11 aspected by mercury|moon:sign:11,aspect:mercury:planet:moon|personality|shubh|0|मीन राशीतील चंद्रावर बुधाची दृष्टी: विनोदी, हजरजबाबी.
+18|11|224|Moon in sign 11 aspected by jupiter|moon:sign:11,aspect:jupiter:planet:moon|personality|shubh|0|मीन राशीतील चंद्रावर गुरूची दृष्टी: राजासमान अधिकार.
+18|11|224|Moon in sign 11 aspected by venus|moon:sign:11,aspect:venus:planet:moon|personality|shubh|0|मीन राशीतील चंद्रावर शुक्राची दृष्टी: विद्वान.
+18|11|224|Moon in sign 11 aspected by saturn|moon:sign:11,aspect:saturn:planet:moon|personality|ashubh|0|मीन राशीतील चंद्रावर शनीची दृष्टी: चुकीच्या कृत्यांकडे कल.
+18|11|224|Moon in sign 11 aspected by sun|moon:sign:11,aspect:sun:planet:moon|personality|ashubh|0|मीन राशीतील चंद्रावर सूर्याची दृष्टी: चुकीच्या कृत्यांकडे कल.

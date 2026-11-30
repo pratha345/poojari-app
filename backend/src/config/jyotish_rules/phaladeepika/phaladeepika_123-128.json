@@ -1,0 +1,706 @@
+{
+ "usage": {
+  "input_tokens": 3106,
+  "cache_creation_input_tokens": 2110,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 2110,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 3106,
+    "output_tokens": 8223,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2110,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2110,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 8223,
+  "output_tokens_details": {
+   "thinking_tokens": 867
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 8,
+   "sloka": null,
+   "page": 123,
+   "condition_en": "Mars in the 6th house",
+   "tags": [
+    "planet:mars:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती अत्यंत प्रेमासक्त, धनवान व प्रसिद्ध होते; राजासमान अधिकार मिळवून युद्धात विजयी होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": null,
+   "page": 123,
+   "condition_en": "Mars in the 7th house",
+   "tags": [
+    "planet:mars:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "ashubh",
+   "effect_mr": "व्यक्ती अयोग्य कृत्ये करते, रोगांमुळे त्रास भोगते, भटकत राहते आणि तिला पत्नीचा वियोग होतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": null,
+   "page": 123,
+   "condition_en": "Mars in the 8th house",
+   "tags": [
+    "planet:mars:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "longevity",
+   "polarity": "ashubh",
+   "effect_mr": "शरीरात व्यंग असते, दारिद्र्य येते, आयुष्य अल्प असते आणि लोकनिंदा सहन करावी लागते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 9th house",
+   "tags": [
+    "planet:mars:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "ashubh",
+   "effect_mr": "राजाचा मित्र असूनही इतरांचा द्वेष सहन करावा लागतो; पितृसुख नसते आणि हिंसक कृत्याची शक्यता असते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 10th house",
+   "tags": [
+    "planet:mars:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "mishra",
+   "effect_mr": "व्यक्ती राजासमान अधिकारी होते; कठोर पण उदार असते आणि मोठ्या लोकांकडून प्रशंसा मिळवते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 11th house",
+   "tags": [
+    "planet:mars:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "धन व सुख लाभते; व्यक्ती शूर, दुःखरहित आणि सुशील स्वभावाची असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 12th house",
+   "tags": [
+    "planet:mars:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "डोळ्यांत दोष असतो; व्यक्ती क्रूर, पत्नीविना, निंदक व हीन वृत्तीची असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "11",
+   "page": 123,
+   "condition_en": "Mercury in the lagna",
+   "tags": [
+    "planet:mercury:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "education",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती दीर्घायुषी, गोड व चतुर बोलणारी, तीक्ष्ण बुद्धीची आणि सर्व शास्त्रांत जाणकार असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "11",
+   "page": 124,
+   "condition_en": "Mercury in the 2nd house",
+   "tags": [
+    "planet:mercury:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "स्वतःच्या बुद्धिकौशल्याने धन मिळवते; कवी, प्रामाणिक व आकर्षक वाणीची असते आणि उत्तम भोजन लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "11",
+   "page": 124,
+   "condition_en": "Mercury in the 3rd house",
+   "tags": [
+    "planet:mercury:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "mishra",
+   "effect_mr": "व्यक्ती शूर असते, मध्यम आयुष्य लाभते व चांगले भाऊ असतात; मात्र श्रम व खिन्नता अनुभवते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "11",
+   "page": 124,
+   "condition_en": "Mercury in the 4th house",
+   "tags": [
+    "planet:mercury:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "property",
+   "polarity": "shubh",
+   "effect_mr": "विद्वान, विनोदी बोलणारी व सुखी असते; मित्र, जमीन, धान्य, धन व उपभोग लाभतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "12",
+   "page": 124,
+   "condition_en": "Mercury in the 5th house",
+   "tags": [
+    "planet:mercury:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "shubh",
+   "effect_mr": "विद्वान, सुखी व धैर्यवान असते; पुष्कळ संतती होते आणि मंत्रविद्येची जाण असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "12",
+   "page": 124,
+   "condition_en": "Mercury in the 6th house",
+   "tags": [
+    "planet:mercury:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "वादांमुळे रागीट, कठोर बोलणारी व आळशी असते; तरीही शत्रूंचे बळ नष्ट करते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "12",
+   "page": 124,
+   "condition_en": "Mercury in the 7th house",
+   "tags": [
+    "planet:mercury:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "shubh",
+   "effect_mr": "विद्वान, सुंदर वेशभूषा करणारी व मोठेपण लाभलेली असते; श्रीमंत स्त्री पत्नी म्हणून मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "12",
+   "page": 124,
+   "condition_en": "Mercury in the 8th house",
+   "tags": [
+    "planet:mercury:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यापक कीर्ती व दीर्घायुष्य लाभते; कुटुंबाचा आधार, अधिपती व सेनापती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "13",
+   "page": 125,
+   "condition_en": "Mercury in the 9th house",
+   "tags": [
+    "planet:mercury:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "spirituality",
+   "polarity": "shubh",
+   "effect_mr": "विद्या व धन लाभते; सदाचारी, धार्मिक वृत्तीची, सर्वज्ञ व अतिशय वाक्पटु असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "13",
+   "page": 125,
+   "condition_en": "Mercury in the 10th house",
+   "tags": [
+    "planet:mercury:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "हाती घेतलेल्या कार्यात यश मिळते; विद्या, बळ, बुद्धी व सुख लाभते; सत्कर्मी व सत्यवादी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "13",
+   "page": 125,
+   "condition_en": "Mercury in the 11th house",
+   "tags": [
+    "planet:mercury:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "दीर्घायुषी, सत्यवादी, अतिशय श्रीमंत व सुखी असते आणि सेवक लाभतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "13",
+   "page": 125,
+   "condition_en": "Mercury in the 12th house",
+   "tags": [
+    "planet:mercury:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "व्यक्ती दुःखी, विद्याहीन, अपमान सहन करणारी, क्रूर व निष्क्रिय असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "14",
+   "page": 125,
+   "condition_en": "Jupiter in the lagna",
+   "tags": [
+    "planet:jupiter:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती देखणी, भाग्यवान, दीर्घायुषी, निर्भय असते आणि संततीसुख लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "14",
+   "page": 125,
+   "condition_en": "Jupiter in the 2nd house",
+   "tags": [
+    "planet:jupiter:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "वाक्पटु, भोजनाची उत्तम जाण असणारी, सुंदर मुखाची, धनवान व विद्वान असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "14",
+   "page": 125,
+   "condition_en": "Jupiter in the 3rd house",
+   "tags": [
+    "planet:jupiter:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "अनादर सहन करावा लागतो, कंजूष व पापकर्मी, दुष्ट वृत्तीची असते; मात्र भाऊ प्रसिद्ध असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "14",
+   "page": 125,
+   "condition_en": "Jupiter in the 4th house",
+   "tags": [
+    "planet:jupiter:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "shubh",
+   "effect_mr": "आई, मित्र, सेवक, पुत्र, पत्नी व धान्य यांच्यासह सुखाने राहते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "15",
+   "page": 126,
+   "condition_en": "Jupiter in the 5th house",
+   "tags": [
+    "planet:jupiter:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "mishra",
+   "effect_mr": "पुत्रांमुळे त्रास होतो; मात्र व्यक्ती बुद्धिमान असून राजाची सल्लागार होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "15",
+   "page": 126,
+   "condition_en": "Jupiter in the 6th house",
+   "tags": [
+    "planet:jupiter:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "अतिशय आळशी असते व अनादर सहन करते; पण शत्रूंचा नाश करते आणि मंत्र-उच्चाटन विद्येत कुशल असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "15",
+   "page": 126,
+   "condition_en": "Jupiter in the 7th house",
+   "tags": [
+    "planet:jupiter:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "shubh",
+   "effect_mr": "चांगली पत्नी व पुत्र लाभतात; व्यक्ती अतिशय प्रेमळ व वडिलांपेक्षा अधिक दानशूर असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "15",
+   "page": 126,
+   "condition_en": "Jupiter in the 8th house",
+   "tags": [
+    "planet:jupiter:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "mishra",
+   "effect_mr": "दारिद्र्य येते व सेवकवृत्तीने उपजीविका करावी लागते; पापी वृत्तीची पण दीर्घायुषी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "16",
+   "page": 126,
+   "condition_en": "Jupiter in the 9th house",
+   "tags": [
+    "planet:jupiter:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "प्रसिद्ध मंत्री होते; धन व संतती लाभते आणि पुण्यकर्मे करण्यास उत्सुक असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "16",
+   "page": 126,
+   "condition_en": "Jupiter in the 10th house",
+   "tags": [
+    "planet:jupiter:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "सन्मार्गाने वागते, सद्गुणांसाठी प्रसिद्ध होते, खूप श्रीमंत होते आणि राजाची मैत्री लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "16",
+   "page": 126,
+   "condition_en": "Jupiter in the 11th house",
+   "tags": [
+    "planet:jupiter:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "धनवान, निर्भय व दीर्घायुषी असते आणि वाहनसुख लाभते; मात्र संतती थोडी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "16",
+   "page": 126,
+   "condition_en": "Jupiter in the 12th house",
+   "tags": [
+    "planet:jupiter:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "इतरांचा द्वेष सहन करते, कटू बोलणारी, पापी, आळशी व सेवकवृत्तीची असते; संततीसुख नसते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "17",
+   "page": 127,
+   "condition_en": "Venus in the lagna",
+   "tags": [
+    "planet:venus:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "shubh",
+   "effect_mr": "निरोगी व सुंदर शरीर लाभते; व्यक्ती सुखी व दीर्घायुषी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "17",
+   "page": 127,
+   "condition_en": "Venus in the 2nd house",
+   "tags": [
+    "planet:venus:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती कवी होते आणि विविध प्रकारची संपत्ती लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "17",
+   "page": 127,
+   "condition_en": "Venus in the 3rd house",
+   "tags": [
+    "planet:venus:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "ashubh",
+   "effect_mr": "पत्नीसुख नसते; व्यक्ती दुःखी, गरीब, कंजूष व अप्रिय असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "17",
+   "page": 127,
+   "condition_en": "Venus in the 4th house",
+   "tags": [
+    "planet:venus:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "property",
+   "polarity": "shubh",
+   "effect_mr": "उत्तम वाहने, घर, दागिने, वस्त्रे व सुगंधी द्रव्ये लाभतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "18",
+   "page": 127,
+   "condition_en": "Venus in the 5th house",
+   "tags": [
+    "planet:venus:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "अपार संपत्ती लाभते, इतरांचे रक्षण करते, अतिशय शहाणी असते व संततीसुख मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "18",
+   "page": 127,
+   "condition_en": "Venus in the 6th house",
+   "tags": [
+    "planet:venus:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "शत्रू नसतात पण धनही नसते; तरुण स्त्रियांमुळे बिघडते व दुःख भोगते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "18",
+   "page": 127,
+   "condition_en": "Venus in the 7th house",
+   "tags": [
+    "planet:venus:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "mishra",
+   "effect_mr": "चांगली पत्नी व धन लाभते, पण वाईट स्त्रियांशी संबंध ठेवते आणि पत्नीचा वियोग होण्याची शक्यता असते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "18",
+   "page": 127,
+   "condition_en": "Venus in the 8th house",
+   "tags": [
+    "planet:venus:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती दीर्घायुषी, श्रीमंत व भूमीचा अधिपती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 9th house",
+   "tags": [
+    "planet:venus:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "shubh",
+   "effect_mr": "पत्नी, मित्र व संतती लाभते आणि राजकृपेने समृद्धी येते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 10th house",
+   "tags": [
+    "planet:venus:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यापक कीर्ती मिळते, मित्र लाभतात आणि सुखाने कार्यरत असा अधिपती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 11th house",
+   "tags": [
+    "planet:venus:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "श्रीमंत होते, परस्त्रियांच्या सहवासाची आवड असते आणि अनेक सुखसोयी लाभतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "19",
+   "page": 128,
+   "condition_en": "Venus in the 12th house",
+   "tags": [
+    "planet:venus:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "शृंगारसुख, धन व वैभव लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in its exaltation sign",
+   "tags": [
+    "planet:saturn:house:1",
+    "planet:saturn:dignity:exalted"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती राजासमान, प्रमुख किंवा नगराधिपती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in its own sign",
+   "tags": [
+    "planet:saturn:house:1",
+    "planet:saturn:dignity:own"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "व्यक्ती राजासमान, प्रमुख किंवा नगराधिपती होते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "20",
+   "page": 128,
+   "condition_en": "Saturn in the lagna in a sign other than its exaltation or own sign",
+   "tags": [],
+   "unmatched_reason": "Requires negation of dignity (Saturn in lagna not exalted and not in own sign), not expressible in tag vocabulary",
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "लहानपणापासून दुःख व कष्ट भोगावे लागतात, दारिद्र्य येते; व्यक्ती गबाळी व आळशी असते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "21",
+   "page": 128,
+   "condition_en": "Saturn in the 2nd house",
+   "tags": [
+    "planet:saturn:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "mishra",
+   "effect_mr": "चेहरा कुरूप, धनहीन व वाईट मार्गाने वागणारी असते; पण उत्तर वयात परदेशी राहून वाहने, धन व सुख मिळवते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "21",
+   "page": 128,
+   "condition_en": "Saturn in the 3rd house",
+   "tags": [
+    "planet:saturn:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "अतिशय बुद्धिमान, दानशूर व पत्नीसह सुखी असते; मात्र निष्क्रिय व दुःखाने ग्रस्त असते.",
+   "sensitive": false
+  }
+ ]
+}

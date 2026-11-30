@@ -1,0 +1,622 @@
+{
+ "usage": {
+  "input_tokens": 2976,
+  "cache_creation_input_tokens": 2110,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 2110,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "iterations": [
+   {
+    "input_tokens": 2976,
+    "output_tokens": 7089,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2110,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2110,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message",
+    "model": null
+   }
+  ],
+  "output_tokens": 7089,
+  "output_tokens_details": {
+   "thinking_tokens": 918
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "rules": [
+  {
+   "chapter": 7,
+   "sloka": "30",
+   "page": 118,
+   "condition_en": "A planet in debilitation, with the lord of that debilitation sign and/or the lord of its exaltation sign in a kendra",
+   "tags": [
+    "yoga:neechabhanga"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "जातक सम्राट होतो आणि इतर राजे त्याला वंदन करतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "1",
+   "page": 118,
+   "condition_en": "Sun in the 1st house",
+   "tags": [
+    "planet:sun:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "केस कमी, कामात आळशी, रागीट व उतावळा, उंच, गर्विष्ठ, कृश शरीराचा; शूर पण अधीर आणि कठोर मनाचा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "1",
+   "page": 119,
+   "condition_en": "Cancer lagna with the Sun in it",
+   "tags": [
+    "lagna:sign:3",
+    "planet:sun:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "डोळ्यांत मोतीबिंदू होतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "1",
+   "page": 119,
+   "condition_en": "Aries lagna with the Sun in it",
+   "tags": [
+    "lagna:sign:0",
+    "planet:sun:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "डोळ्यांचे विकार होतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "1",
+   "page": 119,
+   "condition_en": "Leo lagna with the Sun in it",
+   "tags": [
+    "lagna:sign:4",
+    "planet:sun:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "जातकाला रातांधळेपणा असतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "1",
+   "page": 119,
+   "condition_en": "Libra lagna with the Sun in it",
+   "tags": [
+    "lagna:sign:6",
+    "planet:sun:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "ashubh",
+   "effect_mr": "दारिद्र्य भोगावे लागते आणि संततीचा नाश होतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "2",
+   "page": 119,
+   "condition_en": "Sun in the 2nd house",
+   "tags": [
+    "planet:sun:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "विद्या, विनय व धन यांचा अभाव असतो आणि बोलताना अडखळतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "2",
+   "page": 119,
+   "condition_en": "Sun in the 3rd house",
+   "tags": [
+    "planet:sun:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "बलवान, शूर, धनवान व उदार असतो, पण नातेवाईकांशी वैर ठेवतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "2",
+   "page": 119,
+   "condition_en": "Sun in the 4th house",
+   "tags": [
+    "planet:sun:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "property",
+   "polarity": "ashubh",
+   "effect_mr": "सुख, नातेवाईक, जमीन, मित्र व घर यांचा अभाव असतो; राजसेवा करतो आणि वडिलोपार्जित संपत्ती खर्च करून टाकतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "3",
+   "page": 119,
+   "condition_en": "Sun in the 5th house",
+   "tags": [
+    "planet:sun:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "ashubh",
+   "effect_mr": "सुख, धन व संतती यांपासून वंचित राहतो आणि आयुष्य अल्प असते; तरी बुद्धिमान असतो व वनप्रदेशात भटकतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "3",
+   "page": 119,
+   "condition_en": "Sun in the 6th house",
+   "tags": [
+    "planet:sun:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "राजा, प्रसिद्ध, सद्गुणी, धनवान व विजयी होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "3",
+   "page": 119,
+   "condition_en": "Sun in the 7th house",
+   "tags": [
+    "planet:sun:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "ashubh",
+   "effect_mr": "राजाची अप्रीती होते, शरीरात व्यंग असते; भटकणारा, पत्नीविना राहणारा व अपमान सहन करणारा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "3",
+   "page": 120,
+   "condition_en": "Sun in the 8th house",
+   "tags": [
+    "planet:sun:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "longevity",
+   "polarity": "ashubh",
+   "effect_mr": "धन व मित्र गमावतो, दीर्घायुषी नसतो आणि दृष्टी कमकुवत असते किंवा अंधत्व येते.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "4",
+   "page": 120,
+   "condition_en": "Sun in the 9th house",
+   "tags": [
+    "planet:sun:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "mishra",
+   "effect_mr": "वडिलांचा वियोग होतो; मात्र संतती व नातेवाईक असतात आणि देव-ब्राह्मणांचा आदर करतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "4",
+   "page": 120,
+   "condition_en": "Sun in the 10th house",
+   "tags": [
+    "planet:sun:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "पुत्र, वाहने, प्रशंसा, बुद्धी, धन, बळ व कीर्ती लाभते; राजपद मिळते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "4",
+   "page": 120,
+   "condition_en": "Sun in the 11th house",
+   "tags": [
+    "planet:sun:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "अतिशय धनवान व दीर्घायुषी होतो; राजा होतो आणि दुःख नसते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "4",
+   "page": 120,
+   "condition_en": "Sun in the 12th house",
+   "tags": [
+    "planet:sun:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "ashubh",
+   "effect_mr": "वडिलांचा द्वेष करतो, दृष्टी दोषपूर्ण असते आणि धन व संतती यांचा अभाव असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "5",
+   "page": 120,
+   "condition_en": "Waxing Moon in the 1st house",
+   "tags": [],
+   "unmatched_reason": "Requires the Moon to be waxing, which is not in the tag vocabulary",
+   "domain": "health",
+   "polarity": "shubh",
+   "effect_mr": "शरीरप्रकृती बळकट व आयुष्य दीर्घ असते; निर्भय, अतिशय सामर्थ्यवान व धनवान होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "5",
+   "page": 120,
+   "condition_en": "Waning Moon in the 1st house",
+   "tags": [],
+   "unmatched_reason": "Requires the Moon to be waning, which is not in the tag vocabulary",
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "वर्धमान चंद्राच्या फळांच्या उलट फळे मिळतात: प्रकृती दुर्बल, आयुष्य कमी, भय व धनाभाव.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "5",
+   "page": 121,
+   "condition_en": "Moon in the 2nd house",
+   "tags": [
+    "planet:moon:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "mishra",
+   "effect_mr": "धनवान, विद्वान किंवा मृदुभाषी असतो; विषयासक्त असतो पण एखाद्या अवयवात दोष असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "5",
+   "page": 121,
+   "condition_en": "Moon in the 3rd house",
+   "tags": [
+    "planet:moon:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "mishra",
+   "effect_mr": "भाऊ असतात; कामुक, बलवान व सामर्थ्यवान असतो पण अतिशय कंजूष असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "6",
+   "page": 121,
+   "condition_en": "Moon in the 4th house",
+   "tags": [
+    "planet:moon:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "property",
+   "polarity": "shubh",
+   "effect_mr": "सुखी व भोगी असतो; दानशूर, मित्र व वाहने असलेला आणि प्रसिद्ध होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "6",
+   "page": 121,
+   "condition_en": "Moon in the 5th house",
+   "tags": [
+    "planet:moon:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "shubh",
+   "effect_mr": "चांगले पुत्र होतात, अतिशय बुद्धिमान असतो, सौम्य चालीचा असतो आणि मंत्रीपद मिळवतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "6",
+   "page": 121,
+   "condition_en": "Moon in the 6th house",
+   "tags": [
+    "planet:moon:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "अल्पायुषी, अज्ञानी असतो, पोटदुखी इत्यादी त्रास होतात आणि अपमान सहन करावा लागतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "6",
+   "page": 121,
+   "condition_en": "Moon in the 7th house",
+   "tags": [
+    "planet:moon:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "shubh",
+   "effect_mr": "दिसायला आकर्षक व अतिशय सुंदर असतो आणि सुंदर स्त्रीचे प्रेम लाभते.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "7",
+   "page": 121,
+   "condition_en": "Moon in the 8th house",
+   "tags": [
+    "planet:moon:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "longevity",
+   "polarity": "ashubh",
+   "effect_mr": "रोगांनी पीडित व अल्पायुषी असतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "7",
+   "page": 121,
+   "condition_en": "Moon in the 9th house",
+   "tags": [
+    "planet:moon:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "general",
+   "polarity": "shubh",
+   "effect_mr": "समृद्ध, सद्गुणी व संततीयुक्त असतो; विजयी होतो आणि त्याची कार्ये सुरुवातीलाच यशस्वी होतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "7",
+   "page": 122,
+   "condition_en": "Moon in the 10th house",
+   "tags": [
+    "planet:moon:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "सत्कर्मे करतो आणि सज्जनांना मदत करणारा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "7",
+   "page": 122,
+   "condition_en": "Moon in the 11th house",
+   "tags": [
+    "planet:moon:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "उदार मनाचा, दीर्घायुषी असतो आणि धन, संतती व सेवक लाभतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "7",
+   "page": 122,
+   "condition_en": "Moon in the 12th house",
+   "tags": [
+    "planet:moon:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "ashubh",
+   "effect_mr": "इतरांना अप्रिय वाटतो, दुःख भोगतो, अपमानित होतो आणि अतिशय आळशी असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "8",
+   "page": 122,
+   "condition_en": "Mars in the 1st house",
+   "tags": [
+    "planet:mars:house:1"
+   ],
+   "unmatched_reason": null,
+   "domain": "health",
+   "polarity": "ashubh",
+   "effect_mr": "एखादा अवयव जखमी असतो, अल्पायुषी असतो आणि अतिशय क्रूर व साहसी असतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "8",
+   "page": 122,
+   "condition_en": "Mars in the 2nd house",
+   "tags": [
+    "planet:mars:house:2"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "ashubh",
+   "effect_mr": "कुरूप चेहऱ्याचा, विद्या व धन नसलेला असतो आणि वाईट लोकांवर अवलंबून राहतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "8",
+   "page": 122,
+   "condition_en": "Mars in the 3rd house",
+   "tags": [
+    "planet:mars:house:3"
+   ],
+   "unmatched_reason": null,
+   "domain": "personality",
+   "polarity": "mishra",
+   "effect_mr": "सद्गुणी, धनवान, शूर, अजिंक्य व सुखी असतो, पण त्याला भाऊ नसतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "8",
+   "page": 122,
+   "condition_en": "Mars in the 4th house",
+   "tags": [
+    "planet:mars:house:4"
+   ],
+   "unmatched_reason": null,
+   "domain": "property",
+   "polarity": "ashubh",
+   "effect_mr": "मित्र, आई, जमीन, सुख, घर व वाहने यांपासून वंचित राहतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "9",
+   "page": 122,
+   "condition_en": "Mars in the 5th house",
+   "tags": [
+    "planet:mars:house:5"
+   ],
+   "unmatched_reason": null,
+   "domain": "children",
+   "polarity": "ashubh",
+   "effect_mr": "दुःखी, संततीहीन, अनेक संकटे भोगणारा, चुगलखोर व दुर्बल मनाचा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "9",
+   "page": 123,
+   "condition_en": "Mars in the 6th house",
+   "tags": [
+    "planet:mars:house:6"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "अतिशय कामासक्त, धनवान व प्रसिद्ध असतो; राजा होतो आणि युद्धात विजयी होतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "9",
+   "page": 123,
+   "condition_en": "Mars in the 7th house",
+   "tags": [
+    "planet:mars:house:7"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "ashubh",
+   "effect_mr": "अयोग्य कृत्ये करतो, रोगाने पीडित होतो, रस्त्यांवर भटकतो आणि पत्नी गमावतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "9",
+   "page": 123,
+   "condition_en": "Mars in the 8th house",
+   "tags": [
+    "planet:mars:house:8"
+   ],
+   "unmatched_reason": null,
+   "domain": "longevity",
+   "polarity": "ashubh",
+   "effect_mr": "शरीरात व्यंग असते, गरीब व अल्पायुषी असतो आणि लोकांच्या निंदेचा विषय होतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 9th house",
+   "tags": [
+    "planet:mars:house:9"
+   ],
+   "unmatched_reason": null,
+   "domain": "family",
+   "polarity": "ashubh",
+   "effect_mr": "राजाचा मित्र असूनही इतरांना अप्रिय असतो; वडिलांचे छत्र नसते आणि हत्येसारखे कृत्य करतो.",
+   "sensitive": true
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 10th house",
+   "tags": [
+    "planet:mars:house:10"
+   ],
+   "unmatched_reason": null,
+   "domain": "career",
+   "polarity": "shubh",
+   "effect_mr": "क्रूर पण उदार राजा होतो आणि मान्यवर लोक त्याची प्रशंसा करतात.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 11th house",
+   "tags": [
+    "planet:mars:house:11"
+   ],
+   "unmatched_reason": null,
+   "domain": "wealth",
+   "polarity": "shubh",
+   "effect_mr": "धन व सुख लाभते; शूर, दुःखरहित व चांगल्या चारित्र्याचा असतो.",
+   "sensitive": false
+  },
+  {
+   "chapter": 8,
+   "sloka": "10",
+   "page": 123,
+   "condition_en": "Mars in the 12th house",
+   "tags": [
+    "planet:mars:house:12"
+   ],
+   "unmatched_reason": null,
+   "domain": "marriage",
+   "polarity": "ashubh",
+   "effect_mr": "डोळ्यांत दोष असतो, क्रूर व पत्नीविना असतो; निंदक व नीच स्वभावाचा असतो.",
+   "sensitive": false
+  }
+ ]
+}

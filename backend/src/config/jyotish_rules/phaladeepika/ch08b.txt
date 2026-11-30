@@ -1,0 +1,36 @@
+# Phaladeepika ch. 8 (remaining): Moon in lagna by paksha, Saturn 4-12, Rahu 1-12, Ketu 1-12
+8|5|120|Waxing Moon in the lagna|moon:waxing,planet:moon:house:1|health|shubh|0|शरीर बळकट, दीर्घायुष्य, निर्भय स्वभाव आणि भरपूर सामर्थ्य व धन लाभते.
+8|5|120|Waning Moon in the lagna|moon:waning,planet:moon:house:1|health|ashubh|1|वर्धमान चंद्राच्या उलट फळ: प्रकृती दुर्बल, आयुष्य कमी, मनात भीती आणि धनाची कमतरता.
+8|22|129|Saturn in the 4th house|planet:saturn:house:4|property|ashubh|1|सुखाची कमतरता, स्वतःचे घर व वाहन मिळण्यात अडचणी, आईचे सुख कमी आणि बालपणी आजारपण.
+8|22|129|Saturn in the 5th house|planet:saturn:house:5|children|ashubh|1|भटकंती, बुद्धीचा गोंधळ, संतती-धन-सुखाची कमतरता; स्वभावात कपट व दुष्टपणा येऊ शकतो.
+8|22|129|Saturn in the 6th house|planet:saturn:house:6|personality|mishra|0|खूप खाणारा, धनवान, हट्टी आणि स्वाभिमानी; मात्र शत्रूंमुळे दबून राहावे लागते.
+8|22|129|Saturn in the 7th house|planet:saturn:house:7|marriage|ashubh|0|वैवाहिक जीवनात असमाधान, गरिबी, भटकंती आणि मनस्ताप.
+8|23|129|Saturn in the 8th house|planet:saturn:house:8|health|ashubh|1|अस्वच्छता, धनाचा अभाव, मूळव्याधीसारखे विकार, कठोर स्वभाव, उपासमार आणि मित्रांकडून उपेक्षा.
+8|24|129|Saturn in the 9th house|planet:saturn:house:9|spirituality|ashubh|1|भाग्य, धन, संतती, वडील आणि धर्मपुण्य यांपासून वंचित; स्वभावात दुष्टपणा.
+8|24|130|Saturn in the 10th house|planet:saturn:house:10|career|shubh|0|राजा किंवा मंत्र्यासारखा अधिकार, शेतीत रस, शूर, धनवान व प्रसिद्ध.
+8|24|130|Saturn in the 11th house|planet:saturn:house:11|wealth|shubh|0|दीर्घायुष्य, टिकणारे धन व चांगले उत्पन्न, शूर, निरोगी व पैसेवाला.
+8|24|130|Saturn in the 12th house|planet:saturn:house:12|personality|ashubh|1|निर्लज्ज, गरीब, संततीहीन, एखाद्या अवयवात दोष, मंदबुद्धी आणि शत्रूंकडून पराभव.
+8|25|130|Rahu in the lagna|planet:rahu:house:1|health|mishra|1|धन व बळ असते, पण आयुष्य कमी आणि डोके-चेहरा अशा वरच्या अवयवांचे विकार होतात.
+8|25|130|Rahu in the 2nd house|planet:rahu:house:2|wealth|mishra|0|बोलण्यात संदिग्धता किंवा अप्रामाणिकपणा, तोंड-चेहऱ्याचे विकार; तरी हळव्या मनाचा, राजाकडून धन मिळवणारा, रागीट पण सुखी.
+8|25|130|Rahu in the 3rd house|planet:rahu:house:3|family|mishra|0|अभिमानी, भावांशी वैर, दृढनिश्चयी, दीर्घायुषी आणि धनवान.
+8|25|130|Rahu in the 4th house|planet:rahu:house:4|personality|ashubh|1|मूर्खपणा, इतरांना दुःख देणारा, मित्र असतात, आयुष्य कमी; कधीकधी सुख मिळते.
+8|26|130|Rahu in the 5th house|planet:rahu:house:5|children|ashubh|0|नाकातून बोलणे, संततीबाबत अडचण, कठोर मन आणि पोटदुखीचा त्रास.
+8|26|131|Rahu in the 6th house|planet:rahu:house:6|health|mishra|0|शत्रूंचा व बाधांचा त्रास, गुदाचे विकार; तरी धनवान व दीर्घायुषी.
+8|26|131|Rahu in the 7th house|planet:rahu:house:7|marriage|ashubh|0|स्त्रियांशी संबंधांमुळे धनहानी, प्रिय व्यक्तीचा वियोग, पौरुष कमी होणे, हेकेखोर व मूर्ख वर्तन.
+8|26|131|Rahu in the 8th house|planet:rahu:house:8|health|ashubh|1|आयुष्य कमी, अशुद्ध कर्मे, एखाद्या अवयवात दोष, वातविकार आणि मर्यादित संतती.
+8|27|131|Rahu in the 9th house|planet:rahu:house:9|career|mishra|0|विरोधी बोलणारा; कुळाचा प्रमुख, गावाचा प्रमुख किंवा नगराधिपती होतो, पण अधर्माची कृत्ये करतो.
+8|27|131|Rahu in the 10th house|planet:rahu:house:10|career|mishra|0|प्रसिद्धी, मर्यादित संतती, दुसऱ्यांच्या कामात गुंतलेला, सत्कर्मात कमी आणि निर्भय.
+8|27|131|Rahu in the 11th house|planet:rahu:house:11|wealth|shubh|0|समृद्धी, दीर्घायुष्य, संतती कमी आणि कानाचे विकार.
+8|27|131|Rahu in the 12th house|planet:rahu:house:12|wealth|ashubh|0|गुप्तपणे पापकर्मे, खूप खर्च आणि जलविकार (कफ-जलोदर इ.).
+8|28|132|Ketu in the lagna|planet:ketu:house:1|personality|ashubh|0|कृतघ्न, दुःखी, चुगलखोर, पदावरून घसरण, शरीरात व्यंग आणि वाईट संगत.
+8|28|132|Ketu in the 2nd house|planet:ketu:house:2|wealth|ashubh|0|विद्या व धनाची कमतरता, कठोर बोलणे, वाईट दृष्टी आणि दुसऱ्यांच्या घरी जेवण्याची वेळ.
+8|29|132|Ketu in the 3rd house|planet:ketu:house:3|family|mishra|1|दीर्घायुष्य, बळ, धन, कीर्ती, पत्नीसह सुख व चांगले भोजन; पण एखाद्या भावाचा वियोग.
+8|29|132|Ketu in the 4th house|planet:ketu:house:4|property|ashubh|1|जमीन, वाहन, आईचे सुख व समाधान कमी; जन्मभूमी सोडून परदेशी, दुसऱ्याच्या आश्रयाने राहणे.
+8|30|132|Ketu in the 5th house|planet:ketu:house:5|children|ashubh|1|संततीबाबत दुःख, पोटाचे विकार, बाधांचा त्रास आणि स्वभावात दुष्टपणा.
+8|30|132|Ketu in the 6th house|planet:ketu:house:6|career|shubh|0|उदार, उत्तम गुणांचा, कायम टिकणारी कीर्ती, दृढता व मोठा अधिकार; शत्रूंचा नाश व इच्छापूर्ती.
+8|31|133|Ketu in the 7th house|planet:ketu:house:7|marriage|ashubh|1|अपमान, वाईट संगत, आतड्यांचे विकार, पत्नीचा वियोग आणि शक्तिक्षय.
+8|31|133|Ketu in the 8th house|planet:ketu:house:8|health|ashubh|1|आयुष्य कमी, प्रियजनांचा वियोग, भांडणे, शस्त्राने इजा आणि कामांत अपयश.
+8|32|133|Ketu in the 9th house|planet:ketu:house:9|family|ashubh|1|अधर्माचा मार्ग, वडिलांचे सुख कमी, दुर्भाग्य, गरिबी आणि सज्जनांची निंदा.
+8|32|133|Ketu in the 10th house|planet:ketu:house:10|career|mishra|0|सत्कर्मात अडथळे व अशुद्ध कर्मे; पण उत्साही, धाडसी आणि खूप प्रसिद्ध.
+8|33|133|Ketu in the 11th house|planet:ketu:house:11|wealth|shubh|0|धनसंचय, अनेक सद्गुण, उत्तम उपभोग, सर्व सोयी उपलब्ध आणि सर्व गरजा पूर्ण.
+8|33|133|Ketu in the 12th house|planet:ketu:house:12|wealth|ashubh|0|गुप्त पापकर्मे, वाईट गोष्टींवर खर्च, धनाचा नाश, निषिद्ध आचरण आणि डोळ्यांचे विकार.
