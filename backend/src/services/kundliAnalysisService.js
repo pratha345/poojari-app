@@ -358,7 +358,11 @@ function gocharNow(now, natal) {
 
 // ── Tags for rule matching ─────────────────────────────────
 function buildTags({ lagnaSign, planets, houses, yogas, dosh, dasha, moonNak }) {
-  const t = [`lagna:sign:${lagnaSign}`, `moon:sign:${planets.find((p) => p.key === 'moon').sign}`, `moon:nakshatra:${moonNak}`];
+  const moonP = planets.find((p) => p.key === 'moon');
+  const sunP = planets.find((p) => p.key === 'sun');
+  // Waxing (shukla) while the Moon is less than 180° ahead of the Sun.
+  const waxing = norm(moonP.lon - sunP.lon) < 180;
+  const t = [`lagna:sign:${lagnaSign}`, `moon:sign:${moonP.sign}`, `moon:nakshatra:${moonNak}`, waxing ? 'moon:waxing' : 'moon:waning'];
   for (const p of planets) {
     t.push(`planet:${p.key}:house:${p.house}`, `planet:${p.key}:sign:${p.sign}`);
     if (p.dignity !== 'node') t.push(`planet:${p.key}:dignity:${p.dignity}`);
@@ -366,11 +370,33 @@ function buildTags({ lagnaSign, planets, houses, yogas, dosh, dasha, moonNak }) 
     if (p.retro && !['rahu', 'ketu'].includes(p.key)) t.push(`planet:${p.key}:retro`);
   }
   for (const h of houses) t.push(`lord:${h.house}:house:${h.lordInHouse}`);
+  // Conjunctions (same house), as "conj:a:b" with the pair in KEYS order.
+  for (let i = 0; i < planets.length; i++) {
+    for (let j = i + 1; j < planets.length; j++) {
+      if (planets[i].house === planets[j].house) t.push(`conj:${planets[i].key}:${planets[j].key}`);
+    }
+  }
+  // Aspects of the seven planets on houses, and on other planets.
+  for (const p of planets) {
+    for (const h of houses) {
+      if (aspectsHouse(p, h.house)) {
+        t.push(`aspect:${p.key}:house:${h.house}`);
+        for (const q of planets) if (q.key !== p.key && q.house === h.house) t.push(`aspect:${p.key}:planet:${q.key}`);
+      }
+    }
+  }
   for (const y of yogas) if (!y.cancelled) t.push(`yoga:${y.id}`);
   if (dosh.present) t.push('dosh:mangal');
   if (dasha) {
+    const owns = (k) => houses.filter((h) => h.lord === k).map((h) => h.house);
     t.push(`dasha:maha:${dasha.maha.lord}`);
-    if (dasha.antar) t.push(`dasha:antar:${dasha.antar.lord}`);
+    for (const h of owns(dasha.maha.lord)) t.push(`dasha:maha:lord_of:${h}`);
+    const mp = planets.find((p) => p.key === dasha.maha.lord);
+    t.push(`dasha:maha:in_house:${mp.house}`);
+    if (dasha.antar) {
+      t.push(`dasha:antar:${dasha.antar.lord}`);
+      for (const h of owns(dasha.antar.lord)) t.push(`dasha:antar:lord_of:${h}`);
+    }
   }
   return [...new Set(t)];
 }

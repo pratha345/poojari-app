@@ -56,6 +56,13 @@ describe('houses, lords and planets', () => {
     expect(a.houses[3].aspectedBy).toEqual(expect.arrayContaining(['saturn', 'mars']));
   });
 
+  test('conjunction and aspect tags', () => {
+    expect(a.tags).toEqual(expect.arrayContaining([
+      'conj:sun:mercury', 'conj:moon:saturn', 'aspect:saturn:house:1', 'aspect:saturn:planet:sun', 'aspect:mars:planet:jupiter',
+    ]));
+    expect(a.tags).not.toContain('conj:sun:moon');
+  });
+
   test('strength label explains itself', () => {
     expect(P.sun.strength.label).toBe('बलवान');
     expect(P.mercury.strength.reasons).toContain('अस्त');
